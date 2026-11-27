@@ -1,0 +1,47 @@
+{
+  "episode_id": "EP002",
+  "title_zh": "草地上的水果野餐",
+  "title_en": "Fruit Picnic on the Grass",
+  "age_group": "3-5",
+  "language_mode": "zh_guided_en_target",
+  "aspect_ratio": "16:9",
+  "target_duration_sec": 56,
+  "theme": "水果野餐",
+  "target_words": [
+    {
+      "word": "apple",
+      "phonetic": "/ˈæp.əl/",
+      "zh_meaning": "苹果",
+      "syllables": "ap-ple",
+      "prop_id": "PROP_APPLE"
+    },
+    {
+      "word": "banana",
+      "phonetic": "/bəˈnɑː.nə/",
+      "zh_meaning": "香蕉",
+      "syllables": "ba-na-na",
+      "prop_id": "PROP_BANANA"
+    },
+    {
+      "word": "orange",
+      "phonetic": "/ˈɒr.ɪndʒ/",
+      "zh_meaning": "橙子",
+      "syllables": "or-ange",
+      "prop_id": "PROP_ORANGE"
+    }
+  ],
+  "review_words": [
+    "monkey"
+  ],
+  "target_pattern": "I like ...!",
+  "characters": [
+    "CHAR_BOBO",
+    "CHAR_MIMI"
+  ],
+  "stage": "rendered",
+  "gates": {
+    "text_approved": true,
+    "pilot_shots_approved": true,
+    "final_approved": false
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "episode_id": "EP012",
+  "title_zh": "我的开心表情包",
+  "title_en": "My Happy Faces",
+  "age_group": "3-5",
+  "language_mode": "zh_guided_en_target",
+  "aspect_ratio": "16:9",
+  "target_duration_sec": 57,
+  "theme": "认识情绪",
+  "target_words": [
+    {
+      "word": "happy",
+      "phonetic": "/ˈhæp.i/",
+      "zh_meaning": "开心的",
+      "syllables": "hap-py",
+      "prop_id": "PROP_HAPPY"
+    },
+    {
+      "word": "sad",
+      "phonetic": "/sæd/",
+      "zh_meaning": "难过的",
+      "syllables": "sad",
+      "prop_id": "PROP_SAD"
+    },
+    {
+      "word": "angry",
+      "phonetic": "/ˈæŋ.ɡri/",
+      "zh_meaning": "生气的",
+      "syllables": "an-gry",
+      "prop_id": "PROP_ANGRY"
+    }
+  ],
+  "review_words": [
+    "cake",
+    "apple"
+  ],
+  "target_pattern": "I am ...!",
+  "characters": [
+    "CHAR_BOBO",
+    "CHAR_MIMI"
+  ],
+  "stage": "rendered",
+  "gates": {
+    "text_approved": true,
+    "pilot_shots_approved": true,
+    "final_approved": false
+  }
+}

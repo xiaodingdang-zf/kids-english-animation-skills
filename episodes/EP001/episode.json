@@ -1,0 +1,39 @@
+{
+  "episode_id": "EP001",
+  "title_zh": "动物园里的捉迷藏",
+  "title_en": "Peek-a-Boo at the Zoo",
+  "age_group": "3-5",
+  "language_mode": "zh_guided_en_target",
+  "aspect_ratio": "16:9",
+  "target_duration_sec": 90,
+  "theme": "去动物园",
+  "target_words": [
+    {
+      "word": "elephant",
+      "phonetic": "/ˈel.ɪ.fənt/",
+      "zh_meaning": "大象",
+      "prop_id": "PROP_ELEPHANT"
+    },
+    {
+      "word": "monkey",
+      "phonetic": "/ˈmʌŋ.ki/",
+      "zh_meaning": "猴子",
+      "prop_id": "PROP_MONKEY"
+    },
+    {
+      "word": "lion",
+      "phonetic": "/ˈlaɪ.ən/",
+      "zh_meaning": "狮子",
+      "prop_id": "PROP_LION"
+    }
+  ],
+  "review_words": [],
+  "target_pattern": "Look! A ...!",
+  "characters": ["CHAR_BOBO", "CHAR_MIMI"],
+  "stage": "rendered",
+  "gates": {
+    "text_approved": true,
+    "pilot_shots_approved": true,
+    "final_approved": false
+  }
+}

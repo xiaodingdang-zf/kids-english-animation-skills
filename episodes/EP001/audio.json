@@ -1,0 +1,407 @@
+{
+  "episode_id": "EP001",
+  "bgm": {
+    "style": "cheerful acoustic ukulele, marimba and soft shaker, bouncy 102 BPM, cozy kids storybook mood",
+    "volume_db": -18,
+    "file_path": "assets/audio/bgm_kids_happy.wav"
+  },
+  "tracks": [
+    {
+      "line_id": "A001",
+      "shot_id": "S001",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "哇，今天天气真好！小熊波波和小兔米米要去动物园玩捉迷藏啦！",
+      "speech_rate": 0.92,
+      "emphasis_words": [],
+      "pause_after_sec": 0.4,
+      "audio_path": "assets/audio/A001.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A002",
+      "shot_id": "S002",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "快帮他们找一找，草丛后面藏着谁呀？",
+      "speech_rate": 0.92,
+      "emphasis_words": [],
+      "pause_after_sec": 0.5,
+      "audio_path": "assets/audio/A002.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A003",
+      "shot_id": "S003",
+      "speaker": "CHAR_BOBO",
+      "language": "zh-CN",
+      "text": "咦？草丛里怎么有一根长长的大水管呀？",
+      "speech_rate": 0.95,
+      "emphasis_words": [],
+      "pause_after_sec": 0.4,
+      "audio_path": "assets/audio/A003.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A004",
+      "shot_id": "S004",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "哈哈，那不是水管，是大象的长鼻子！",
+      "speech_rate": 0.92,
+      "emphasis_words": [],
+      "pause_after_sec": 0.3,
+      "audio_path": "assets/audio/A004.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A005",
+      "shot_id": "S004",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Look! An elephant! Elephant!",
+      "speech_rate": 0.8,
+      "emphasis_words": [
+        "elephant",
+        "Elephant"
+      ],
+      "pause_after_sec": 0.4,
+      "audio_path": "assets/audio/A005.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A006",
+      "shot_id": "S005",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "小朋友，大声叫它的名字，它就会跟你玩哦！",
+      "speech_rate": 0.92,
+      "emphasis_words": [],
+      "pause_after_sec": 0.2,
+      "audio_path": "assets/audio/A006.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A007",
+      "shot_id": "S005",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Can you say elephant?",
+      "speech_rate": 0.8,
+      "emphasis_words": [
+        "elephant"
+      ],
+      "pause_after_sec": 2.5,
+      "audio_path": "assets/audio/A007.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A008",
+      "shot_id": "S006",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Yay! Elephant! Good job!",
+      "speech_rate": 0.82,
+      "emphasis_words": [
+        "Elephant"
+      ],
+      "pause_after_sec": 0.3,
+      "audio_path": "assets/audio/A008.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A009",
+      "shot_id": "S006",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "哈哈，大象喷出彩虹水花给你点赞啦！",
+      "speech_rate": 0.92,
+      "emphasis_words": [],
+      "pause_after_sec": 0.4,
+      "audio_path": "assets/audio/A009.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A010",
+      "shot_id": "S007",
+      "speaker": "CHAR_BOBO",
+      "language": "zh-CN",
+      "text": "哎呀！我的小红帽飞去哪儿啦？",
+      "speech_rate": 0.95,
+      "emphasis_words": [],
+      "pause_after_sec": 0.4,
+      "audio_path": "assets/audio/A010.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A011",
+      "shot_id": "S008",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "快看树上！原来是调皮的小猴子呀！",
+      "speech_rate": 0.92,
+      "emphasis_words": [],
+      "pause_after_sec": 0.3,
+      "audio_path": "assets/audio/A011.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A012",
+      "shot_id": "S008",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Look! A monkey! Monkey!",
+      "speech_rate": 0.8,
+      "emphasis_words": [
+        "monkey",
+        "Monkey"
+      ],
+      "pause_after_sec": 0.4,
+      "audio_path": "assets/audio/A012.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A013",
+      "shot_id": "S009",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "我们一起喊小猴子，让它把帽子还给波波吧！",
+      "speech_rate": 0.92,
+      "emphasis_words": [],
+      "pause_after_sec": 0.2,
+      "audio_path": "assets/audio/A013.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A014",
+      "shot_id": "S009",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Say monkey!",
+      "speech_rate": 0.8,
+      "emphasis_words": [
+        "monkey"
+      ],
+      "pause_after_sec": 2.5,
+      "audio_path": "assets/audio/A014.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A015",
+      "shot_id": "S010",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Woohoo! Monkey! You did it!",
+      "speech_rate": 0.82,
+      "emphasis_words": [
+        "Monkey"
+      ],
+      "pause_after_sec": 0.3,
+      "audio_path": "assets/audio/A015.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A016",
+      "shot_id": "S010",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "小猴子好开心，把帽子还给波波啦！",
+      "speech_rate": 0.92,
+      "emphasis_words": [],
+      "pause_after_sec": 0.4,
+      "audio_path": "assets/audio/A016.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A017",
+      "shot_id": "S011",
+      "speaker": "CHAR_MIMI",
+      "language": "zh-CN",
+      "text": "嘘，前面毛茸茸、金灿灿的是谁呀？",
+      "speech_rate": 0.92,
+      "emphasis_words": [],
+      "pause_after_sec": 0.4,
+      "audio_path": "assets/audio/A017.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A018",
+      "shot_id": "S012",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "哇，是一只刚睡醒、爱打哈欠的小狮子！",
+      "speech_rate": 0.92,
+      "emphasis_words": [],
+      "pause_after_sec": 0.3,
+      "audio_path": "assets/audio/A018.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A019",
+      "shot_id": "S012",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Look! A lion! Lion!",
+      "speech_rate": 0.8,
+      "emphasis_words": [
+        "lion",
+        "Lion"
+      ],
+      "pause_after_sec": 0.4,
+      "audio_path": "assets/audio/A019.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A020",
+      "shot_id": "S013",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "一起来跟可爱的小狮子打个招呼吧！",
+      "speech_rate": 0.92,
+      "emphasis_words": [],
+      "pause_after_sec": 0.2,
+      "audio_path": "assets/audio/A020.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A021",
+      "shot_id": "S013",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Can you say lion?",
+      "speech_rate": 0.8,
+      "emphasis_words": [
+        "lion"
+      ],
+      "pause_after_sec": 2.5,
+      "audio_path": "assets/audio/A021.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A022",
+      "shot_id": "S014",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Awesome! Lion! Roar!",
+      "speech_rate": 0.82,
+      "emphasis_words": [
+        "Lion"
+      ],
+      "pause_after_sec": 0.5,
+      "audio_path": "assets/audio/A022.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A023",
+      "shot_id": "S015",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "今天我们在动物园交到了三位新朋友！",
+      "speech_rate": 0.92,
+      "emphasis_words": [],
+      "pause_after_sec": 0.2,
+      "audio_path": "assets/audio/A023.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A024",
+      "shot_id": "S015",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Elephant! Monkey! Lion!",
+      "speech_rate": 0.78,
+      "emphasis_words": [
+        "Elephant",
+        "Monkey",
+        "Lion"
+      ],
+      "pause_after_sec": 0.4,
+      "audio_path": "assets/audio/A024.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A025",
+      "shot_id": "S016",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "你今天读得太棒啦，我们下次再一起玩！",
+      "speech_rate": 0.92,
+      "emphasis_words": [],
+      "pause_after_sec": 0.2,
+      "audio_path": "assets/audio/A025.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A026",
+      "shot_id": "S016",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Bye-bye!",
+      "speech_rate": 0.85,
+      "emphasis_words": [
+        "Bye-bye"
+      ],
+      "pause_after_sec": 0.5,
+      "audio_path": "assets/audio/A026.mp3",
+      "status": "approved"
+    }
+  ],
+  "sfx": [
+    {
+      "sfx_id": "SFX001",
+      "shot_id": "S004",
+      "cue": "cute playful baby elephant trumpet and sparkle chime",
+      "offset_sec": 0.4,
+      "file_path": "",
+      "status": "pending"
+    },
+    {
+      "sfx_id": "SFX002",
+      "shot_id": "S006",
+      "cue": "funny cartoon water splash sneeze and kids giggle cheer",
+      "offset_sec": 0.6,
+      "file_path": "",
+      "status": "pending"
+    },
+    {
+      "sfx_id": "SFX003",
+      "shot_id": "S007",
+      "cue": "cartoon comic zip-up sound as red cap is lifted",
+      "offset_sec": 1.8,
+      "file_path": "",
+      "status": "pending"
+    },
+    {
+      "sfx_id": "SFX004",
+      "shot_id": "S008",
+      "cue": "playful cute monkey ooh-ooh aah-aah and bright pop",
+      "offset_sec": 0.5,
+      "file_path": "",
+      "status": "pending"
+    },
+    {
+      "sfx_id": "SFX005",
+      "shot_id": "S010",
+      "cue": "soft applause and joyful giggle",
+      "offset_sec": 0.4,
+      "file_path": "",
+      "status": "pending"
+    },
+    {
+      "sfx_id": "SFX006",
+      "shot_id": "S012",
+      "cue": "cute sleepy yawn turning into a tiny friendly lion roar",
+      "offset_sec": 1.0,
+      "file_path": "",
+      "status": "pending"
+    },
+    {
+      "sfx_id": "SFX007",
+      "shot_id": "S015",
+      "cue": "three ascending xylophone ding chimes for review words",
+      "offset_sec": 2.2,
+      "file_path": "",
+      "status": "pending"
+    }
+  ]
+}

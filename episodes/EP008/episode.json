@@ -1,0 +1,48 @@
+{
+  "episode_id": "EP008",
+  "title_zh": "波波的快乐早餐",
+  "title_en": "Bobo's Happy Breakfast",
+  "age_group": "3-5",
+  "language_mode": "zh_guided_en_target",
+  "aspect_ratio": "16:9",
+  "target_duration_sec": 56,
+  "theme": "快乐吃早餐",
+  "target_words": [
+    {
+      "word": "milk",
+      "phonetic": "/mɪlk/",
+      "zh_meaning": "牛奶",
+      "syllables": "milk",
+      "prop_id": "PROP_MILK"
+    },
+    {
+      "word": "egg",
+      "phonetic": "/eɡ/",
+      "zh_meaning": "鸡蛋",
+      "syllables": "egg",
+      "prop_id": "PROP_EGG"
+    },
+    {
+      "word": "cake",
+      "phonetic": "/keɪk/",
+      "zh_meaning": "小蛋糕",
+      "syllables": "cake",
+      "prop_id": "PROP_CAKE"
+    }
+  ],
+  "review_words": [
+    "apple",
+    "banana"
+  ],
+  "target_pattern": "Yummy ...!",
+  "characters": [
+    "CHAR_BOBO",
+    "CHAR_MIMI"
+  ],
+  "stage": "rendered",
+  "gates": {
+    "text_approved": true,
+    "pilot_shots_approved": true,
+    "final_approved": false
+  }
+}

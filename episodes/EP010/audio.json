@@ -1,0 +1,281 @@
+{
+  "episode_id": "EP010",
+  "bgm": {
+    "style": "cheerful acoustic ukulele and marimba, kids friendly",
+    "volume_db": -18,
+    "file_path": "assets/audio/bgm_kids_happy.wav"
+  },
+  "tracks": [
+    {
+      "line_id": "A001",
+      "shot_id": "S001",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "天黑啦，软绵绵的夜晚来咯！波波和米米要跟夜空里的好朋友说晚安啦！",
+      "speech_rate": 0.9,
+      "emphasis_words": [],
+      "pause_after_sec": 0.4,
+      "audio_path": "assets/audio/A001.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A002",
+      "shot_id": "S002",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "快看窗外弯弯亮亮的大月亮，月亮就是 moon！",
+      "speech_rate": 0.9,
+      "emphasis_words": [
+        "moon"
+      ],
+      "pause_after_sec": 0.3,
+      "audio_path": "assets/audio/A002.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A003",
+      "shot_id": "S002",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Good night, moon! Moon!",
+      "speech_rate": 0.78,
+      "emphasis_words": [
+        "moon"
+      ],
+      "pause_after_sec": 0.4,
+      "audio_path": "assets/audio/A003.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A004",
+      "shot_id": "S003",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "轻轻和大月亮说声晚安，跟着读 moon 吧！",
+      "speech_rate": 0.9,
+      "emphasis_words": [
+        "moon"
+      ],
+      "pause_after_sec": 0.2,
+      "audio_path": "assets/audio/A004.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A005",
+      "shot_id": "S003",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Can you say moon?",
+      "speech_rate": 0.78,
+      "emphasis_words": [
+        "moon"
+      ],
+      "pause_after_sec": 2.5,
+      "audio_path": "assets/audio/A005.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A006",
+      "shot_id": "S004",
+      "speaker": "CHAR_BOBO",
+      "language": "zh-CN",
+      "text": "哇，一、二、三，有三颗小星星在对我眨眼睛呀！",
+      "speech_rate": 0.92,
+      "emphasis_words": [
+        "star"
+      ],
+      "pause_after_sec": 0.3,
+      "audio_path": "assets/audio/A006.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A007",
+      "shot_id": "S004",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "一闪一闪亮晶晶的小星星，叫做 star！",
+      "speech_rate": 0.9,
+      "emphasis_words": [
+        "star"
+      ],
+      "pause_after_sec": 0.3,
+      "audio_path": "assets/audio/A007.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A008",
+      "shot_id": "S004",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "One, two, three! Good night, star! Star!",
+      "speech_rate": 0.78,
+      "emphasis_words": [
+        "star"
+      ],
+      "pause_after_sec": 0.4,
+      "audio_path": "assets/audio/A008.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A009",
+      "shot_id": "S005",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "张开小手像星星眨眼睛，一起来读 star 吧！",
+      "speech_rate": 0.9,
+      "emphasis_words": [
+        "star"
+      ],
+      "pause_after_sec": 0.2,
+      "audio_path": "assets/audio/A009.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A010",
+      "shot_id": "S005",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Say star!",
+      "speech_rate": 0.78,
+      "emphasis_words": [
+        "star"
+      ],
+      "pause_after_sec": 2.5,
+      "audio_path": "assets/audio/A010.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A011",
+      "shot_id": "S006",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "盖好软绵绵的小被子，乖乖睡觉就是 sleep！",
+      "speech_rate": 0.9,
+      "emphasis_words": [
+        "sleep"
+      ],
+      "pause_after_sec": 0.3,
+      "audio_path": "assets/audio/A011.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A012",
+      "shot_id": "S006",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Time to sleep! Sleep!",
+      "speech_rate": 0.78,
+      "emphasis_words": [
+        "sleep"
+      ],
+      "pause_after_sec": 0.4,
+      "audio_path": "assets/audio/A012.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A013",
+      "shot_id": "S007",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "把小手垫在脸蛋下，轻轻读出 sleep 吧！",
+      "speech_rate": 0.9,
+      "emphasis_words": [
+        "sleep"
+      ],
+      "pause_after_sec": 0.2,
+      "audio_path": "assets/audio/A013.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A014",
+      "shot_id": "S007",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Can you say sleep?",
+      "speech_rate": 0.78,
+      "emphasis_words": [
+        "sleep"
+      ],
+      "pause_after_sec": 2.5,
+      "audio_path": "assets/audio/A014.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A015",
+      "shot_id": "S008",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Sweet dreams! Good night, moon and star!",
+      "speech_rate": 0.8,
+      "emphasis_words": [
+        "sleep"
+      ],
+      "pause_after_sec": 0.4,
+      "audio_path": "assets/audio/A015.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A016",
+      "shot_id": "S008",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "宝宝真棒，祝你今晚做个甜甜的美梦！",
+      "speech_rate": 0.9,
+      "emphasis_words": [
+        "sleep"
+      ],
+      "pause_after_sec": 0.3,
+      "audio_path": "assets/audio/A016.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A017",
+      "shot_id": "S009",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "睡觉前再来轻声复习一遍三个晚安单词！",
+      "speech_rate": 0.9,
+      "emphasis_words": [],
+      "pause_after_sec": 0.2,
+      "audio_path": "assets/audio/A017.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A018",
+      "shot_id": "S009",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Moon! Star! Sleep!",
+      "speech_rate": 0.76,
+      "emphasis_words": [],
+      "pause_after_sec": 0.4,
+      "audio_path": "assets/audio/A018.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A019",
+      "shot_id": "S010",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "第一季圆满完成啦，晚安宝贝！",
+      "speech_rate": 0.9,
+      "emphasis_words": [],
+      "pause_after_sec": 0.2,
+      "audio_path": "assets/audio/A019.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A020",
+      "shot_id": "S010",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Good night! Bye-bye!",
+      "speech_rate": 0.8,
+      "emphasis_words": [],
+      "pause_after_sec": 0.4,
+      "audio_path": "assets/audio/A020.mp3",
+      "status": "approved"
+    }
+  ],
+  "sfx": []
+}

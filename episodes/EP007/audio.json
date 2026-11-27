@@ -1,0 +1,295 @@
+{
+  "episode_id": "EP007",
+  "bgm": {
+    "style": "cheerful acoustic ukulele and marimba, kids friendly",
+    "volume_db": -18,
+    "file_path": "assets/audio/bgm_kids_happy.wav"
+  },
+  "tracks": [
+    {
+      "line_id": "A001",
+      "shot_id": "S001",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "洗得干干净净的波波和米米，今天要和小朋友玩指五官小游戏啦！",
+      "speech_rate": 0.92,
+      "emphasis_words": [],
+      "pause_after_sec": 0.4,
+      "audio_path": "assets/audio/A001.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A002",
+      "shot_id": "S002",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "眨一眨亮晶晶的大眼睛，眼睛就是 eyes！",
+      "speech_rate": 0.92,
+      "emphasis_words": [
+        "eyes"
+      ],
+      "pause_after_sec": 0.3,
+      "audio_path": "assets/audio/A002.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A003",
+      "shot_id": "S002",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Touch your eyes! Eyes!",
+      "speech_rate": 0.8,
+      "emphasis_words": [
+        "eyes"
+      ],
+      "pause_after_sec": 0.4,
+      "audio_path": "assets/audio/A003.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A004",
+      "shot_id": "S003",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "指一指你的小眼睛，大声跟着读吧！",
+      "speech_rate": 0.92,
+      "emphasis_words": [
+        "eyes"
+      ],
+      "pause_after_sec": 0.2,
+      "audio_path": "assets/audio/A004.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A005",
+      "shot_id": "S003",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Can you say eyes?",
+      "speech_rate": 0.8,
+      "emphasis_words": [
+        "eyes"
+      ],
+      "pause_after_sec": 2.5,
+      "audio_path": "assets/audio/A005.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A006",
+      "shot_id": "S004",
+      "speaker": "CHAR_MIMI",
+      "language": "zh-CN",
+      "text": "嘻嘻，我的长耳朵一抖一抖，能听见小鸟唱歌哦！",
+      "speech_rate": 0.92,
+      "emphasis_words": [
+        "ears"
+      ],
+      "pause_after_sec": 0.3,
+      "audio_path": "assets/audio/A006.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A007",
+      "shot_id": "S004",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "用来听声音的小耳朵，叫做 ears！",
+      "speech_rate": 0.92,
+      "emphasis_words": [
+        "ears"
+      ],
+      "pause_after_sec": 0.3,
+      "audio_path": "assets/audio/A007.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A008",
+      "shot_id": "S004",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Touch your ears! Ears!",
+      "speech_rate": 0.8,
+      "emphasis_words": [
+        "ears"
+      ],
+      "pause_after_sec": 0.4,
+      "audio_path": "assets/audio/A008.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A009",
+      "shot_id": "S005",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "摸一摸你的小耳朵，一起来读 ears 吧！",
+      "speech_rate": 0.92,
+      "emphasis_words": [
+        "ears"
+      ],
+      "pause_after_sec": 0.2,
+      "audio_path": "assets/audio/A009.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A010",
+      "shot_id": "S005",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Say ears!",
+      "speech_rate": 0.8,
+      "emphasis_words": [
+        "ears"
+      ],
+      "pause_after_sec": 2.5,
+      "audio_path": "assets/audio/A010.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A011",
+      "shot_id": "S006",
+      "speaker": "CHAR_BOBO",
+      "language": "zh-CN",
+      "text": "咦？小蝴蝶怎么停在我的小鼻子上啦，痒痒的！",
+      "speech_rate": 0.95,
+      "emphasis_words": [
+        "nose"
+      ],
+      "pause_after_sec": 0.3,
+      "audio_path": "assets/audio/A011.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A012",
+      "shot_id": "S006",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "哈哈，点一点可爱的小鼻尖，鼻子就是 nose！",
+      "speech_rate": 0.92,
+      "emphasis_words": [
+        "nose"
+      ],
+      "pause_after_sec": 0.3,
+      "audio_path": "assets/audio/A012.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A013",
+      "shot_id": "S006",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Touch your nose! Nose!",
+      "speech_rate": 0.8,
+      "emphasis_words": [
+        "nose"
+      ],
+      "pause_after_sec": 0.4,
+      "audio_path": "assets/audio/A013.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A014",
+      "shot_id": "S007",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "叮咚点一下你的小鼻子，大声读 nose 吧！",
+      "speech_rate": 0.92,
+      "emphasis_words": [
+        "nose"
+      ],
+      "pause_after_sec": 0.2,
+      "audio_path": "assets/audio/A014.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A015",
+      "shot_id": "S007",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Can you say nose?",
+      "speech_rate": 0.8,
+      "emphasis_words": [
+        "nose"
+      ],
+      "pause_after_sec": 2.5,
+      "audio_path": "assets/audio/A015.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A016",
+      "shot_id": "S008",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Awesome! Eyes, ears, and nose! You did it!",
+      "speech_rate": 0.82,
+      "emphasis_words": [
+        "nose"
+      ],
+      "pause_after_sec": 0.4,
+      "audio_path": "assets/audio/A016.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A017",
+      "shot_id": "S008",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "反应真快呀，小蝴蝶都在为你鼓掌呢！",
+      "speech_rate": 0.92,
+      "emphasis_words": [
+        "nose"
+      ],
+      "pause_after_sec": 0.3,
+      "audio_path": "assets/audio/A017.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A018",
+      "shot_id": "S009",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "伸出小手指，再来一起复习一遍吧！",
+      "speech_rate": 0.92,
+      "emphasis_words": [],
+      "pause_after_sec": 0.2,
+      "audio_path": "assets/audio/A018.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A019",
+      "shot_id": "S009",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Eyes! Ears! Nose!",
+      "speech_rate": 0.78,
+      "emphasis_words": [],
+      "pause_after_sec": 0.4,
+      "audio_path": "assets/audio/A019.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A020",
+      "shot_id": "S010",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "你太棒啦，我们下集故事再一起玩！",
+      "speech_rate": 0.92,
+      "emphasis_words": [],
+      "pause_after_sec": 0.2,
+      "audio_path": "assets/audio/A020.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A021",
+      "shot_id": "S010",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Bye-bye!",
+      "speech_rate": 0.85,
+      "emphasis_words": [],
+      "pause_after_sec": 0.4,
+      "audio_path": "assets/audio/A021.mp3",
+      "status": "approved"
+    }
+  ],
+  "sfx": []
+}

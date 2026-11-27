@@ -1,0 +1,309 @@
+{
+  "episode_id": "EP027",
+  "bgm": {
+    "style": "cheerful acoustic ukulele and marimba, kids friendly",
+    "volume_db": -18,
+    "file_path": "assets/audio/bgm_kids_happy.wav"
+  },
+  "tracks": [
+    {
+      "line_id": "A001",
+      "shot_id": "S001",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "夏天暖洋洋！今天波波和米米要开水果小摊，做一杯神奇彩虹奶昔！",
+      "speech_rate": 0.92,
+      "emphasis_words": [],
+      "pause_after_sec": 0.4,
+      "audio_path": "assets/audio/A001.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A002",
+      "shot_id": "S002",
+      "speaker": "CHAR_BOBO",
+      "language": "zh-CN",
+      "text": "先放一个像小葫芦一样脆脆甜甜的大梨子！",
+      "speech_rate": 0.95,
+      "emphasis_words": [
+        "pear"
+      ],
+      "pause_after_sec": 0.3,
+      "audio_path": "assets/audio/A002.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A003",
+      "shot_id": "S002",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "多汁香甜的梨子，英文叫做 pear！",
+      "speech_rate": 0.92,
+      "emphasis_words": [
+        "pear"
+      ],
+      "pause_after_sec": 0.3,
+      "audio_path": "assets/audio/A003.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A004",
+      "shot_id": "S002",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Mix the pear! Sweet pear!",
+      "speech_rate": 0.8,
+      "emphasis_words": [
+        "pear"
+      ],
+      "pause_after_sec": 0.4,
+      "audio_path": "assets/audio/A004.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A005",
+      "shot_id": "S003",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "捧起甜甜的大梨子，大声跟着读 pear 吧！",
+      "speech_rate": 0.92,
+      "emphasis_words": [
+        "pear"
+      ],
+      "pause_after_sec": 0.2,
+      "audio_path": "assets/audio/A005.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A006",
+      "shot_id": "S003",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Can you say pear?",
+      "speech_rate": 0.8,
+      "emphasis_words": [
+        "pear"
+      ],
+      "pause_after_sec": 2.5,
+      "audio_path": "assets/audio/A006.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A007",
+      "shot_id": "S004",
+      "speaker": "CHAR_MIMI",
+      "language": "zh-CN",
+      "text": "咚咚咚！一串圆滚滚像紫珍珠一样的葡萄跳进杯子啦！",
+      "speech_rate": 0.92,
+      "emphasis_words": [
+        "grape"
+      ],
+      "pause_after_sec": 0.3,
+      "audio_path": "assets/audio/A007.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A008",
+      "shot_id": "S004",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "圆溜溜的紫色葡萄，叫做 grape！",
+      "speech_rate": 0.92,
+      "emphasis_words": [
+        "grape"
+      ],
+      "pause_after_sec": 0.3,
+      "audio_path": "assets/audio/A008.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A009",
+      "shot_id": "S004",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Mix the grape! Purple grape!",
+      "speech_rate": 0.8,
+      "emphasis_words": [
+        "grape"
+      ],
+      "pause_after_sec": 0.4,
+      "audio_path": "assets/audio/A009.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A010",
+      "shot_id": "S005",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "摘一颗紫葡萄，一起来读 grape 吧！",
+      "speech_rate": 0.92,
+      "emphasis_words": [
+        "grape"
+      ],
+      "pause_after_sec": 0.2,
+      "audio_path": "assets/audio/A010.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A011",
+      "shot_id": "S005",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Say grape!",
+      "speech_rate": 0.8,
+      "emphasis_words": [
+        "grape"
+      ],
+      "pause_after_sec": 2.5,
+      "audio_path": "assets/audio/A011.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A012",
+      "shot_id": "S006",
+      "speaker": "CHAR_BOBO",
+      "language": "zh-CN",
+      "text": "哇，这个粉嫩嫩的大桃子闻起来真香呀！",
+      "speech_rate": 0.95,
+      "emphasis_words": [
+        "peach"
+      ],
+      "pause_after_sec": 0.3,
+      "audio_path": "assets/audio/A012.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A013",
+      "shot_id": "S006",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "粉嘟嘟香甜的水蜜桃，就是 peach！",
+      "speech_rate": 0.92,
+      "emphasis_words": [
+        "peach"
+      ],
+      "pause_after_sec": 0.3,
+      "audio_path": "assets/audio/A013.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A014",
+      "shot_id": "S006",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Mix the peach! Pink peach!",
+      "speech_rate": 0.8,
+      "emphasis_words": [
+        "peach"
+      ],
+      "pause_after_sec": 0.4,
+      "audio_path": "assets/audio/A014.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A015",
+      "shot_id": "S007",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "比一颗粉桃心，大声读出 peach 吧！",
+      "speech_rate": 0.92,
+      "emphasis_words": [
+        "peach"
+      ],
+      "pause_after_sec": 0.2,
+      "audio_path": "assets/audio/A015.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A016",
+      "shot_id": "S007",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Can you say peach?",
+      "speech_rate": 0.8,
+      "emphasis_words": [
+        "peach"
+      ],
+      "pause_after_sec": 2.5,
+      "audio_path": "assets/audio/A016.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A017",
+      "shot_id": "S008",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Shake, shake! Yummy pear, grape, and peach smoothie!",
+      "speech_rate": 0.82,
+      "emphasis_words": [
+        "peach"
+      ],
+      "pause_after_sec": 0.4,
+      "audio_path": "assets/audio/A017.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A018",
+      "shot_id": "S008",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "哇，彩虹水果奶昔摇出来啦，干杯！",
+      "speech_rate": 0.92,
+      "emphasis_words": [
+        "peach"
+      ],
+      "pause_after_sec": 0.3,
+      "audio_path": "assets/audio/A018.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A019",
+      "shot_id": "S009",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "一起来复习今天的三位新水果朋友！",
+      "speech_rate": 0.92,
+      "emphasis_words": [],
+      "pause_after_sec": 0.2,
+      "audio_path": "assets/audio/A019.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A020",
+      "shot_id": "S009",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Pear! Grape! Peach!",
+      "speech_rate": 0.78,
+      "emphasis_words": [],
+      "pause_after_sec": 0.4,
+      "audio_path": "assets/audio/A020.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A021",
+      "shot_id": "S010",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "水果奶昔真美味，我们下集见！",
+      "speech_rate": 0.92,
+      "emphasis_words": [],
+      "pause_after_sec": 0.2,
+      "audio_path": "assets/audio/A021.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A022",
+      "shot_id": "S010",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Bye-bye!",
+      "speech_rate": 0.85,
+      "emphasis_words": [],
+      "pause_after_sec": 0.4,
+      "audio_path": "assets/audio/A022.mp3",
+      "status": "approved"
+    }
+  ],
+  "sfx": []
+}

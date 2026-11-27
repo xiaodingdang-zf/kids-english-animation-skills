@@ -1,0 +1,295 @@
+{
+  "episode_id": "EP011",
+  "bgm": {
+    "style": "cheerful acoustic ukulele and marimba, kids friendly",
+    "volume_db": -18,
+    "file_path": "assets/audio/bgm_kids_happy.wav"
+  },
+  "tracks": [
+    {
+      "line_id": "A001",
+      "shot_id": "S001",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "第二季出发啦！滴答叭叭，快看波波和米米在小镇路上遇见了哪些交通工具！",
+      "speech_rate": 0.92,
+      "emphasis_words": [],
+      "pause_after_sec": 0.4,
+      "audio_path": "assets/audio/A001.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A002",
+      "shot_id": "S002",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "快看！一辆圆滚滚的红色小汽车滴滴开过来啦！",
+      "speech_rate": 0.92,
+      "emphasis_words": [
+        "car"
+      ],
+      "pause_after_sec": 0.3,
+      "audio_path": "assets/audio/A002.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A003",
+      "shot_id": "S002",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Go, car! Red car!",
+      "speech_rate": 0.8,
+      "emphasis_words": [
+        "car"
+      ],
+      "pause_after_sec": 0.4,
+      "audio_path": "assets/audio/A003.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A004",
+      "shot_id": "S003",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "握紧你的小方向盘，大声跟着读 car 吧！",
+      "speech_rate": 0.92,
+      "emphasis_words": [
+        "car"
+      ],
+      "pause_after_sec": 0.2,
+      "audio_path": "assets/audio/A004.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A005",
+      "shot_id": "S003",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Can you say car?",
+      "speech_rate": 0.8,
+      "emphasis_words": [
+        "car"
+      ],
+      "pause_after_sec": 2.5,
+      "audio_path": "assets/audio/A005.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A006",
+      "shot_id": "S004",
+      "speaker": "CHAR_MIMI",
+      "language": "zh-CN",
+      "text": "哇！大大的黄公交车也停下来等小鸭子过马路呢！",
+      "speech_rate": 0.92,
+      "emphasis_words": [
+        "bus"
+      ],
+      "pause_after_sec": 0.3,
+      "audio_path": "assets/audio/A006.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A007",
+      "shot_id": "S004",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "能坐好多小伙伴的大公交车，叫做 bus！",
+      "speech_rate": 0.92,
+      "emphasis_words": [
+        "bus"
+      ],
+      "pause_after_sec": 0.3,
+      "audio_path": "assets/audio/A007.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A008",
+      "shot_id": "S004",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Go, bus! Yellow bus!",
+      "speech_rate": 0.8,
+      "emphasis_words": [
+        "bus"
+      ],
+      "pause_after_sec": 0.4,
+      "audio_path": "assets/audio/A008.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A009",
+      "shot_id": "S005",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "转一转大车轮，一起来读 bus 吧！",
+      "speech_rate": 0.92,
+      "emphasis_words": [
+        "bus"
+      ],
+      "pause_after_sec": 0.2,
+      "audio_path": "assets/audio/A009.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A010",
+      "shot_id": "S005",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Say bus!",
+      "speech_rate": 0.8,
+      "emphasis_words": [
+        "bus"
+      ],
+      "pause_after_sec": 2.5,
+      "audio_path": "assets/audio/A010.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A011",
+      "shot_id": "S006",
+      "speaker": "CHAR_BOBO",
+      "language": "zh-CN",
+      "text": "叮铃铃！我骑着蓝色小自行车来啦！",
+      "speech_rate": 0.95,
+      "emphasis_words": [
+        "bike"
+      ],
+      "pause_after_sec": 0.3,
+      "audio_path": "assets/audio/A011.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A012",
+      "shot_id": "S006",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "用小脚丫踩的自行车，就是 bike！",
+      "speech_rate": 0.92,
+      "emphasis_words": [
+        "bike"
+      ],
+      "pause_after_sec": 0.3,
+      "audio_path": "assets/audio/A012.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A013",
+      "shot_id": "S006",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Go, bike! Blue bike!",
+      "speech_rate": 0.8,
+      "emphasis_words": [
+        "bike"
+      ],
+      "pause_after_sec": 0.4,
+      "audio_path": "assets/audio/A013.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A014",
+      "shot_id": "S007",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "叮铃铃按小铃铛，大声读出 bike 吧！",
+      "speech_rate": 0.92,
+      "emphasis_words": [
+        "bike"
+      ],
+      "pause_after_sec": 0.2,
+      "audio_path": "assets/audio/A014.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A015",
+      "shot_id": "S007",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Can you say bike?",
+      "speech_rate": 0.8,
+      "emphasis_words": [
+        "bike"
+      ],
+      "pause_after_sec": 2.5,
+      "audio_path": "assets/audio/A015.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A016",
+      "shot_id": "S008",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Yay! Red car, yellow bus, blue bike! Let's go!",
+      "speech_rate": 0.82,
+      "emphasis_words": [
+        "bike"
+      ],
+      "pause_after_sec": 0.4,
+      "audio_path": "assets/audio/A016.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A017",
+      "shot_id": "S008",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "你读得太棒啦，大家一起安全出发！",
+      "speech_rate": 0.92,
+      "emphasis_words": [
+        "bike"
+      ],
+      "pause_after_sec": 0.3,
+      "audio_path": "assets/audio/A017.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A018",
+      "shot_id": "S009",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "一起来复习今天认识的三个交通工具！",
+      "speech_rate": 0.92,
+      "emphasis_words": [],
+      "pause_after_sec": 0.2,
+      "audio_path": "assets/audio/A018.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A019",
+      "shot_id": "S009",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Car! Bus! Bike!",
+      "speech_rate": 0.78,
+      "emphasis_words": [],
+      "pause_after_sec": 0.4,
+      "audio_path": "assets/audio/A019.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A020",
+      "shot_id": "S010",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "小小司机真棒，我们下集再见！",
+      "speech_rate": 0.92,
+      "emphasis_words": [],
+      "pause_after_sec": 0.2,
+      "audio_path": "assets/audio/A020.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A021",
+      "shot_id": "S010",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Bye-bye!",
+      "speech_rate": 0.85,
+      "emphasis_words": [],
+      "pause_after_sec": 0.4,
+      "audio_path": "assets/audio/A021.mp3",
+      "status": "approved"
+    }
+  ],
+  "sfx": []
+}

@@ -1,0 +1,49 @@
+{
+  "episode_id": "EP018",
+  "title_zh": "会变魔术的形状积木",
+  "title_en": "Magic Shape Blocks",
+  "age_group": "3-5",
+  "language_mode": "zh_guided_en_target",
+  "aspect_ratio": "16:9",
+  "target_duration_sec": 57,
+  "theme": "认识基础形状",
+  "target_words": [
+    {
+      "word": "circle",
+      "phonetic": "/ˈsɜː.kəl/",
+      "zh_meaning": "圆形",
+      "syllables": "cir-cle",
+      "prop_id": "PROP_CIRCLE"
+    },
+    {
+      "word": "square",
+      "phonetic": "/skweər/",
+      "zh_meaning": "正方形",
+      "syllables": "square",
+      "prop_id": "PROP_SQUARE"
+    },
+    {
+      "word": "triangle",
+      "phonetic": "/ˈtraɪ.æŋ.ɡəl/",
+      "zh_meaning": "三角形",
+      "syllables": "tri-an-gle",
+      "prop_id": "PROP_TRIANGLE"
+    }
+  ],
+  "review_words": [
+    "red",
+    "blue",
+    "yellow"
+  ],
+  "target_pattern": "It's a ...!",
+  "characters": [
+    "CHAR_BOBO",
+    "CHAR_MIMI"
+  ],
+  "stage": "rendered",
+  "gates": {
+    "text_approved": true,
+    "pilot_shots_approved": true,
+    "final_approved": false
+  }
+}

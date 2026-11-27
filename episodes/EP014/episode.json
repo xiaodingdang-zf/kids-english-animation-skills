@@ -1,0 +1,49 @@
+{
+  "episode_id": "EP014",
+  "title_zh": "魔法玩具箱",
+  "title_en": "The Magic Toy Box",
+  "age_group": "3-5",
+  "language_mode": "zh_guided_en_target",
+  "aspect_ratio": "16:9",
+  "target_duration_sec": 56,
+  "theme": "好玩玩具",
+  "target_words": [
+    {
+      "word": "ball",
+      "phonetic": "/bɔːl/",
+      "zh_meaning": "皮球",
+      "syllables": "ball",
+      "prop_id": "PROP_BALL"
+    },
+    {
+      "word": "doll",
+      "phonetic": "/dɒl/",
+      "zh_meaning": "布娃娃",
+      "syllables": "doll",
+      "prop_id": "PROP_DOLL"
+    },
+    {
+      "word": "kite",
+      "phonetic": "/kaɪt/",
+      "zh_meaning": "风筝",
+      "syllables": "kite",
+      "prop_id": "PROP_KITE"
+    }
+  ],
+  "review_words": [
+    "one",
+    "two",
+    "three"
+  ],
+  "target_pattern": "Play with the ...!",
+  "characters": [
+    "CHAR_BOBO",
+    "CHAR_MIMI"
+  ],
+  "stage": "rendered",
+  "gates": {
+    "text_approved": true,
+    "pilot_shots_approved": true,
+    "final_approved": false
+  }
+}

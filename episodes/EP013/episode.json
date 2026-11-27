@@ -1,0 +1,48 @@
+{
+  "episode_id": "EP013",
+  "title_zh": "暖暖的一家人",
+  "title_en": "My Sweet Family",
+  "age_group": "3-5",
+  "language_mode": "zh_guided_en_target",
+  "aspect_ratio": "16:9",
+  "target_duration_sec": 56,
+  "theme": "家庭成员",
+  "target_words": [
+    {
+      "word": "mom",
+      "phonetic": "/mɒm/",
+      "zh_meaning": "妈妈",
+      "syllables": "mom",
+      "prop_id": "PROP_MOM"
+    },
+    {
+      "word": "dad",
+      "phonetic": "/dæd/",
+      "zh_meaning": "爸爸",
+      "syllables": "dad",
+      "prop_id": "PROP_DAD"
+    },
+    {
+      "word": "baby",
+      "phonetic": "/ˈbeɪ.bi/",
+      "zh_meaning": "小宝宝",
+      "syllables": "ba-by",
+      "prop_id": "PROP_BABY"
+    }
+  ],
+  "review_words": [
+    "milk",
+    "cake"
+  ],
+  "target_pattern": "I love ...!",
+  "characters": [
+    "CHAR_BOBO",
+    "CHAR_MIMI"
+  ],
+  "stage": "rendered",
+  "gates": {
+    "text_approved": true,
+    "pilot_shots_approved": true,
+    "final_approved": false
+  }
+}

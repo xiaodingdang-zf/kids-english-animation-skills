@@ -1,0 +1,16 @@
+# Secrets (NEVER commit!)
+.env
+.env.*
+!.env.example
+
+# Generated bulky media & temp files
+exports/
+episodes/*/EP*.mp4
+episodes/*/final.mp4
+episodes/*/assets/
+kids-english-animation-skills-for-muse.zip
+
+# Python & OS noise
+__pycache__/
+*.pyc
+.DS_Store

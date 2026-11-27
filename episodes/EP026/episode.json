@@ -1,0 +1,48 @@
+{
+  "episode_id": "EP026",
+  "title_zh": "暖暖的小卧室",
+  "title_en": "My Cozy Little Room",
+  "age_group": "3-5",
+  "language_mode": "zh_guided_en_target",
+  "aspect_ratio": "16:9",
+  "target_duration_sec": 56,
+  "theme": "居家家具",
+  "target_words": [
+    {
+      "word": "bed",
+      "phonetic": "/bed/",
+      "zh_meaning": "小床",
+      "syllables": "bed",
+      "prop_id": "PROP_BED"
+    },
+    {
+      "word": "chair",
+      "phonetic": "/tʃeər/",
+      "zh_meaning": "椅子",
+      "syllables": "chair",
+      "prop_id": "PROP_CHAIR"
+    },
+    {
+      "word": "table",
+      "phonetic": "/ˈteɪ.bəl/",
+      "zh_meaning": "桌子",
+      "syllables": "ta-ble",
+      "prop_id": "PROP_TABLE"
+    }
+  ],
+  "review_words": [
+    "sleep",
+    "book"
+  ],
+  "target_pattern": "This is my ...!",
+  "characters": [
+    "CHAR_BOBO",
+    "CHAR_MIMI"
+  ],
+  "stage": "rendered",
+  "gates": {
+    "text_approved": true,
+    "pilot_shots_approved": true,
+    "final_approved": false
+  }
+}

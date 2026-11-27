@@ -1,0 +1,309 @@
+{
+  "episode_id": "EP030",
+  "bgm": {
+    "style": "cheerful acoustic ukulele and marimba, kids friendly",
+    "volume_db": -18,
+    "file_path": "assets/audio/bgm_kids_happy.wav"
+  },
+  "tracks": [
+    {
+      "line_id": "A001",
+      "shot_id": "S001",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "哇！第 30 集盛大草地派对开始啦，所有熟悉的好朋友全都来啦！",
+      "speech_rate": 0.92,
+      "emphasis_words": [],
+      "pause_after_sec": 0.4,
+      "audio_path": "assets/audio/A001.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A002",
+      "shot_id": "S002",
+      "speaker": "CHAR_BOBO",
+      "language": "zh-CN",
+      "text": "有这么多好朋友一起玩，真是太幸福啦！",
+      "speech_rate": 0.95,
+      "emphasis_words": [
+        "friend"
+      ],
+      "pause_after_sec": 0.3,
+      "audio_path": "assets/audio/A002.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A003",
+      "shot_id": "S002",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "陪伴我们一起笑的好朋友，英文叫做 friend！",
+      "speech_rate": 0.92,
+      "emphasis_words": [
+        "friend"
+      ],
+      "pause_after_sec": 0.3,
+      "audio_path": "assets/audio/A003.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A004",
+      "shot_id": "S002",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "My good friend! Friend!",
+      "speech_rate": 0.8,
+      "emphasis_words": [
+        "friend"
+      ],
+      "pause_after_sec": 0.4,
+      "audio_path": "assets/audio/A004.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A005",
+      "shot_id": "S003",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "拉拉身边好朋友的手，大声读 friend 吧！",
+      "speech_rate": 0.92,
+      "emphasis_words": [
+        "friend"
+      ],
+      "pause_after_sec": 0.2,
+      "audio_path": "assets/audio/A005.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A006",
+      "shot_id": "S003",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Can you say friend?",
+      "speech_rate": 0.8,
+      "emphasis_words": [
+        "friend"
+      ],
+      "pause_after_sec": 2.5,
+      "audio_path": "assets/audio/A006.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A007",
+      "shot_id": "S004",
+      "speaker": "CHAR_MIMI",
+      "language": "zh-CN",
+      "text": "把甜甜的蛋糕和苹果分给大家，快乐就会变成两倍哦！",
+      "speech_rate": 0.92,
+      "emphasis_words": [
+        "share"
+      ],
+      "pause_after_sec": 0.3,
+      "audio_path": "assets/audio/A007.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A008",
+      "shot_id": "S004",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "把好东西分给小伙伴，分享叫做 share！",
+      "speech_rate": 0.92,
+      "emphasis_words": [
+        "share"
+      ],
+      "pause_after_sec": 0.3,
+      "audio_path": "assets/audio/A008.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A009",
+      "shot_id": "S004",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Let's share! Share, share!",
+      "speech_rate": 0.8,
+      "emphasis_words": [
+        "share"
+      ],
+      "pause_after_sec": 0.4,
+      "audio_path": "assets/audio/A009.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A010",
+      "shot_id": "S005",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "伸出小手分享快乐，一起来读 share 吧！",
+      "speech_rate": 0.92,
+      "emphasis_words": [
+        "share"
+      ],
+      "pause_after_sec": 0.2,
+      "audio_path": "assets/audio/A010.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A011",
+      "shot_id": "S005",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Say share!",
+      "speech_rate": 0.8,
+      "emphasis_words": [
+        "share"
+      ],
+      "pause_after_sec": 2.5,
+      "audio_path": "assets/audio/A011.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A012",
+      "shot_id": "S006",
+      "speaker": "CHAR_BOBO",
+      "language": "zh-CN",
+      "text": "还有最暖心的单词，送给屏幕前最棒的小朋友！",
+      "speech_rate": 0.95,
+      "emphasis_words": [
+        "love"
+      ],
+      "pause_after_sec": 0.3,
+      "audio_path": "assets/audio/A012.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A013",
+      "shot_id": "S006",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "满满温暖的爱，英文叫做 love！",
+      "speech_rate": 0.92,
+      "emphasis_words": [
+        "love"
+      ],
+      "pause_after_sec": 0.3,
+      "audio_path": "assets/audio/A013.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A014",
+      "shot_id": "S006",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "We love you! Love!",
+      "speech_rate": 0.8,
+      "emphasis_words": [
+        "love"
+      ],
+      "pause_after_sec": 0.4,
+      "audio_path": "assets/audio/A014.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A015",
+      "shot_id": "S007",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "在头顶比一颗大爱心，大声读出 love 吧！",
+      "speech_rate": 0.92,
+      "emphasis_words": [
+        "love"
+      ],
+      "pause_after_sec": 0.2,
+      "audio_path": "assets/audio/A015.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A016",
+      "shot_id": "S007",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Can you say love?",
+      "speech_rate": 0.8,
+      "emphasis_words": [
+        "love"
+      ],
+      "pause_after_sec": 2.5,
+      "audio_path": "assets/audio/A016.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A017",
+      "shot_id": "S008",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Hooray! Friend, share, and love! We love you!",
+      "speech_rate": 0.82,
+      "emphasis_words": [
+        "love"
+      ],
+      "pause_after_sec": 0.4,
+      "audio_path": "assets/audio/A017.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A018",
+      "shot_id": "S008",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "恭喜宝贝跟着波波学完 30 集，认识了整整 90 个英语单词！",
+      "speech_rate": 0.92,
+      "emphasis_words": [
+        "love"
+      ],
+      "pause_after_sec": 0.3,
+      "audio_path": "assets/audio/A018.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A019",
+      "shot_id": "S009",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "再来记住今天最温暖的三个单词！",
+      "speech_rate": 0.92,
+      "emphasis_words": [],
+      "pause_after_sec": 0.2,
+      "audio_path": "assets/audio/A019.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A020",
+      "shot_id": "S009",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Friend! Share! Love!",
+      "speech_rate": 0.78,
+      "emphasis_words": [],
+      "pause_after_sec": 0.4,
+      "audio_path": "assets/audio/A020.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A021",
+      "shot_id": "S010",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "你真是太棒的小朋友啦，波波和米米永远陪你快乐成长！",
+      "speech_rate": 0.92,
+      "emphasis_words": [],
+      "pause_after_sec": 0.2,
+      "audio_path": "assets/audio/A021.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A022",
+      "shot_id": "S010",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "We love you! Bye-bye!",
+      "speech_rate": 0.82,
+      "emphasis_words": [],
+      "pause_after_sec": 0.4,
+      "audio_path": "assets/audio/A022.mp3",
+      "status": "approved"
+    }
+  ],
+  "sfx": []
+}

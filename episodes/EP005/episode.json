@@ -1,0 +1,48 @@
+{
+  "episode_id": "EP005",
+  "title_zh": "叮咚！数字小火车",
+  "title_en": "Choo-Choo Number Train",
+  "age_group": "3-5",
+  "language_mode": "zh_guided_en_target",
+  "aspect_ratio": "16:9",
+  "target_duration_sec": 56,
+  "theme": "数字启蒙 1-2-3",
+  "target_words": [
+    {
+      "word": "one",
+      "phonetic": "/wʌn/",
+      "zh_meaning": "一",
+      "syllables": "one",
+      "prop_id": "PROP_NUM_ONE"
+    },
+    {
+      "word": "two",
+      "phonetic": "/tuː/",
+      "zh_meaning": "二",
+      "syllables": "two",
+      "prop_id": "PROP_NUM_TWO"
+    },
+    {
+      "word": "three",
+      "phonetic": "/θriː/",
+      "zh_meaning": "三",
+      "syllables": "three",
+      "prop_id": "PROP_NUM_THREE"
+    }
+  ],
+  "review_words": [
+    "apple",
+    "banana"
+  ],
+  "target_pattern": "One, two, three!",
+  "characters": [
+    "CHAR_BOBO",
+    "CHAR_MIMI"
+  ],
+  "stage": "rendered",
+  "gates": {
+    "text_approved": true,
+    "pilot_shots_approved": true,
+    "final_approved": false
+  }
+}

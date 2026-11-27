@@ -1,0 +1,49 @@
+{
+  "episode_id": "EP017",
+  "title_zh": "草地快乐运动会",
+  "title_en": "Happy Grass Sports Day",
+  "age_group": "3-5",
+  "language_mode": "zh_guided_en_target",
+  "aspect_ratio": "16:9",
+  "target_duration_sec": 57,
+  "theme": "快乐做运动",
+  "target_words": [
+    {
+      "word": "run",
+      "phonetic": "/rʌn/",
+      "zh_meaning": "跑",
+      "syllables": "run",
+      "prop_id": "PROP_RUN"
+    },
+    {
+      "word": "jump",
+      "phonetic": "/dʒʌmp/",
+      "zh_meaning": "跳",
+      "syllables": "jump",
+      "prop_id": "PROP_JUMP"
+    },
+    {
+      "word": "dance",
+      "phonetic": "/dɑːns/",
+      "zh_meaning": "跳舞",
+      "syllables": "dance",
+      "prop_id": "PROP_DANCE"
+    }
+  ],
+  "review_words": [
+    "cat",
+    "dog",
+    "duck"
+  ],
+  "target_pattern": "I can ...!",
+  "characters": [
+    "CHAR_BOBO",
+    "CHAR_MIMI"
+  ],
+  "stage": "rendered",
+  "gates": {
+    "text_approved": true,
+    "pilot_shots_approved": true,
+    "final_approved": false
+  }
+}

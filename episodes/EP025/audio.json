@@ -1,0 +1,295 @@
+{
+  "episode_id": "EP025",
+  "bgm": {
+    "style": "cheerful acoustic ukulele and marimba, kids friendly",
+    "volume_db": -18,
+    "file_path": "assets/audio/bgm_kids_happy.wav"
+  },
+  "tracks": [
+    {
+      "line_id": "A001",
+      "shot_id": "S001",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "呜呜！数字小火车要穿过彩虹隧道啦！今天我们从四五六继续数七、八、九！",
+      "speech_rate": 0.92,
+      "emphasis_words": [],
+      "pause_after_sec": 0.4,
+      "audio_path": "assets/audio/A001.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A002",
+      "shot_id": "S002",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "车厢里装着 7 颗香甜的大草莓！七就是 seven！",
+      "speech_rate": 0.92,
+      "emphasis_words": [
+        "seven"
+      ],
+      "pause_after_sec": 0.3,
+      "audio_path": "assets/audio/A002.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A003",
+      "shot_id": "S002",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Seven! Seven strawberries!",
+      "speech_rate": 0.8,
+      "emphasis_words": [
+        "seven"
+      ],
+      "pause_after_sec": 0.4,
+      "audio_path": "assets/audio/A003.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A004",
+      "shot_id": "S003",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "伸出 7 根小手指，大声跟着读 seven 吧！",
+      "speech_rate": 0.92,
+      "emphasis_words": [
+        "seven"
+      ],
+      "pause_after_sec": 0.2,
+      "audio_path": "assets/audio/A004.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A005",
+      "shot_id": "S003",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Can you say seven?",
+      "speech_rate": 0.8,
+      "emphasis_words": [
+        "seven"
+      ],
+      "pause_after_sec": 2.5,
+      "audio_path": "assets/audio/A005.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A006",
+      "shot_id": "S004",
+      "speaker": "CHAR_MIMI",
+      "language": "zh-CN",
+      "text": "哇，满满一车厢有 8 朵香香的小黄花！",
+      "speech_rate": 0.92,
+      "emphasis_words": [
+        "eight"
+      ],
+      "pause_after_sec": 0.3,
+      "audio_path": "assets/audio/A006.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A007",
+      "shot_id": "S004",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "八朵漂亮的小花，八就是 eight！",
+      "speech_rate": 0.92,
+      "emphasis_words": [
+        "eight"
+      ],
+      "pause_after_sec": 0.3,
+      "audio_path": "assets/audio/A007.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A008",
+      "shot_id": "S004",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Eight! Eight flowers!",
+      "speech_rate": 0.8,
+      "emphasis_words": [
+        "eight"
+      ],
+      "pause_after_sec": 0.4,
+      "audio_path": "assets/audio/A008.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A009",
+      "shot_id": "S005",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "伸出 8 根小手指，一起来读 eight 吧！",
+      "speech_rate": 0.92,
+      "emphasis_words": [
+        "eight"
+      ],
+      "pause_after_sec": 0.2,
+      "audio_path": "assets/audio/A009.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A010",
+      "shot_id": "S005",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Say eight!",
+      "speech_rate": 0.8,
+      "emphasis_words": [
+        "eight"
+      ],
+      "pause_after_sec": 2.5,
+      "audio_path": "assets/audio/A010.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A011",
+      "shot_id": "S006",
+      "speaker": "CHAR_BOBO",
+      "language": "zh-CN",
+      "text": "哇！九颗发光小星星把车厢照得亮晶晶的！",
+      "speech_rate": 0.95,
+      "emphasis_words": [
+        "nine"
+      ],
+      "pause_after_sec": 0.3,
+      "audio_path": "assets/audio/A011.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A012",
+      "shot_id": "S006",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "九颗闪闪发光的小星星，九就是 nine！",
+      "speech_rate": 0.92,
+      "emphasis_words": [
+        "nine"
+      ],
+      "pause_after_sec": 0.3,
+      "audio_path": "assets/audio/A012.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A013",
+      "shot_id": "S006",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Nine! Nine stars!",
+      "speech_rate": 0.8,
+      "emphasis_words": [
+        "nine"
+      ],
+      "pause_after_sec": 0.4,
+      "audio_path": "assets/audio/A013.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A014",
+      "shot_id": "S007",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "大声喊出 nine，小火车就要冲出彩虹隧道啦！",
+      "speech_rate": 0.92,
+      "emphasis_words": [
+        "nine"
+      ],
+      "pause_after_sec": 0.2,
+      "audio_path": "assets/audio/A014.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A015",
+      "shot_id": "S007",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Can you say nine?",
+      "speech_rate": 0.8,
+      "emphasis_words": [
+        "nine"
+      ],
+      "pause_after_sec": 2.5,
+      "audio_path": "assets/audio/A015.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A016",
+      "shot_id": "S008",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Seven, eight, nine, and ten! Woohoo!",
+      "speech_rate": 0.8,
+      "emphasis_words": [
+        "nine"
+      ],
+      "pause_after_sec": 0.4,
+      "audio_path": "assets/audio/A016.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A017",
+      "shot_id": "S008",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "太棒啦，宝宝现在能从 1 一口气数到 10 啦！",
+      "speech_rate": 0.92,
+      "emphasis_words": [
+        "nine"
+      ],
+      "pause_after_sec": 0.3,
+      "audio_path": "assets/audio/A017.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A018",
+      "shot_id": "S009",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "再来一起复习今天的三个新数字！",
+      "speech_rate": 0.92,
+      "emphasis_words": [],
+      "pause_after_sec": 0.2,
+      "audio_path": "assets/audio/A018.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A019",
+      "shot_id": "S009",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Seven! Eight! Nine!",
+      "speech_rate": 0.78,
+      "emphasis_words": [],
+      "pause_after_sec": 0.4,
+      "audio_path": "assets/audio/A019.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A020",
+      "shot_id": "S010",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "小小数学家真棒，我们下集再见！",
+      "speech_rate": 0.92,
+      "emphasis_words": [],
+      "pause_after_sec": 0.2,
+      "audio_path": "assets/audio/A020.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A021",
+      "shot_id": "S010",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Bye-bye!",
+      "speech_rate": 0.85,
+      "emphasis_words": [],
+      "pause_after_sec": 0.4,
+      "audio_path": "assets/audio/A021.mp3",
+      "status": "approved"
+    }
+  ],
+  "sfx": []
+}

@@ -1,0 +1,48 @@
+{
+  "episode_id": "EP009",
+  "title_zh": "出门穿衣大冒险",
+  "title_en": "Getting Dressed Adventure",
+  "age_group": "3-5",
+  "language_mode": "zh_guided_en_target",
+  "aspect_ratio": "16:9",
+  "target_duration_sec": 56,
+  "theme": "自己穿衣服",
+  "target_words": [
+    {
+      "word": "hat",
+      "phonetic": "/hæt/",
+      "zh_meaning": "帽子",
+      "syllables": "hat",
+      "prop_id": "PROP_HAT"
+    },
+    {
+      "word": "shoes",
+      "phonetic": "/ʃuːz/",
+      "zh_meaning": "鞋子",
+      "syllables": "shoes",
+      "prop_id": "PROP_SHOES"
+    },
+    {
+      "word": "coat",
+      "phonetic": "/kəʊt/",
+      "zh_meaning": "外套",
+      "syllables": "coat",
+      "prop_id": "PROP_COAT"
+    }
+  ],
+  "review_words": [
+    "red",
+    "blue"
+  ],
+  "target_pattern": "Put on your ...!",
+  "characters": [
+    "CHAR_BOBO",
+    "CHAR_MIMI"
+  ],
+  "stage": "rendered",
+  "gates": {
+    "text_approved": true,
+    "pilot_shots_approved": true,
+    "final_approved": false
+  }
+}

@@ -1,0 +1,295 @@
+{
+  "episode_id": "EP014",
+  "bgm": {
+    "style": "cheerful acoustic ukulele and marimba, kids friendly",
+    "volume_db": -18,
+    "file_path": "assets/audio/bgm_kids_happy.wav"
+  },
+  "tracks": [
+    {
+      "line_id": "A001",
+      "shot_id": "S001",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "快看草地上有一只魔法玩具箱！一、二、三，看看里面藏着什么好玩玩具！",
+      "speech_rate": 0.92,
+      "emphasis_words": [],
+      "pause_after_sec": 0.4,
+      "audio_path": "assets/audio/A001.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A002",
+      "shot_id": "S002",
+      "speaker": "CHAR_BOBO",
+      "language": "zh-CN",
+      "text": "哇哈哈！大皮球蹦到我的小红帽上转圈圈啦！",
+      "speech_rate": 0.95,
+      "emphasis_words": [
+        "ball"
+      ],
+      "pause_after_sec": 0.3,
+      "audio_path": "assets/audio/A002.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A003",
+      "shot_id": "S002",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "圆圆的、会弹跳的大皮球，英文叫做 ball！",
+      "speech_rate": 0.92,
+      "emphasis_words": [
+        "ball"
+      ],
+      "pause_after_sec": 0.3,
+      "audio_path": "assets/audio/A003.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A004",
+      "shot_id": "S002",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Play with the ball! Ball!",
+      "speech_rate": 0.8,
+      "emphasis_words": [
+        "ball"
+      ],
+      "pause_after_sec": 0.4,
+      "audio_path": "assets/audio/A004.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A005",
+      "shot_id": "S003",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "啪啪拍一拍大皮球，大声跟着读 ball 吧！",
+      "speech_rate": 0.92,
+      "emphasis_words": [
+        "ball"
+      ],
+      "pause_after_sec": 0.2,
+      "audio_path": "assets/audio/A005.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A006",
+      "shot_id": "S003",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Can you say ball?",
+      "speech_rate": 0.8,
+      "emphasis_words": [
+        "ball"
+      ],
+      "pause_after_sec": 2.5,
+      "audio_path": "assets/audio/A006.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A007",
+      "shot_id": "S004",
+      "speaker": "CHAR_MIMI",
+      "language": "zh-CN",
+      "text": "看！我最喜欢的软软布娃娃也在里面呀！",
+      "speech_rate": 0.92,
+      "emphasis_words": [
+        "doll"
+      ],
+      "pause_after_sec": 0.3,
+      "audio_path": "assets/audio/A007.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A008",
+      "shot_id": "S004",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "可爱的布娃娃，叫做 doll！",
+      "speech_rate": 0.92,
+      "emphasis_words": [
+        "doll"
+      ],
+      "pause_after_sec": 0.3,
+      "audio_path": "assets/audio/A008.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A009",
+      "shot_id": "S004",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Play with the doll! Doll!",
+      "speech_rate": 0.8,
+      "emphasis_words": [
+        "doll"
+      ],
+      "pause_after_sec": 0.4,
+      "audio_path": "assets/audio/A009.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A010",
+      "shot_id": "S005",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "抱抱可爱的小娃娃，一起来读 doll 吧！",
+      "speech_rate": 0.92,
+      "emphasis_words": [
+        "doll"
+      ],
+      "pause_after_sec": 0.2,
+      "audio_path": "assets/audio/A010.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A011",
+      "shot_id": "S005",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Say doll!",
+      "speech_rate": 0.8,
+      "emphasis_words": [
+        "doll"
+      ],
+      "pause_after_sec": 2.5,
+      "audio_path": "assets/audio/A011.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A012",
+      "shot_id": "S006",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "哇！风一吹，彩色风筝高高飞上蓝天啦！风筝就是 kite！",
+      "speech_rate": 0.92,
+      "emphasis_words": [
+        "kite"
+      ],
+      "pause_after_sec": 0.3,
+      "audio_path": "assets/audio/A012.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A013",
+      "shot_id": "S006",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Fly the kite! Kite!",
+      "speech_rate": 0.8,
+      "emphasis_words": [
+        "kite"
+      ],
+      "pause_after_sec": 0.4,
+      "audio_path": "assets/audio/A013.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A014",
+      "shot_id": "S007",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "拉紧风筝线抬头看天空，大声读 kite 吧！",
+      "speech_rate": 0.92,
+      "emphasis_words": [
+        "kite"
+      ],
+      "pause_after_sec": 0.2,
+      "audio_path": "assets/audio/A014.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A015",
+      "shot_id": "S007",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Can you say kite?",
+      "speech_rate": 0.8,
+      "emphasis_words": [
+        "kite"
+      ],
+      "pause_after_sec": 2.5,
+      "audio_path": "assets/audio/A015.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A016",
+      "shot_id": "S008",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "One, two, three! Ball, doll, and kite! Awesome!",
+      "speech_rate": 0.82,
+      "emphasis_words": [
+        "kite"
+      ],
+      "pause_after_sec": 0.4,
+      "audio_path": "assets/audio/A016.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A017",
+      "shot_id": "S008",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "哈哈，和好朋友一起分享玩具最快乐啦！",
+      "speech_rate": 0.92,
+      "emphasis_words": [
+        "kite"
+      ],
+      "pause_after_sec": 0.3,
+      "audio_path": "assets/audio/A017.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A018",
+      "shot_id": "S009",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "一起来复习今天的三个玩具单词！",
+      "speech_rate": 0.92,
+      "emphasis_words": [],
+      "pause_after_sec": 0.2,
+      "audio_path": "assets/audio/A018.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A019",
+      "shot_id": "S009",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Ball! Doll! Kite!",
+      "speech_rate": 0.78,
+      "emphasis_words": [],
+      "pause_after_sec": 0.4,
+      "audio_path": "assets/audio/A019.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A020",
+      "shot_id": "S010",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "玩完玩具记得收进箱子哦，下集见！",
+      "speech_rate": 0.92,
+      "emphasis_words": [],
+      "pause_after_sec": 0.2,
+      "audio_path": "assets/audio/A020.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A021",
+      "shot_id": "S010",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Bye-bye!",
+      "speech_rate": 0.85,
+      "emphasis_words": [],
+      "pause_after_sec": 0.4,
+      "audio_path": "assets/audio/A021.mp3",
+      "status": "approved"
+    }
+  ],
+  "sfx": []
+}

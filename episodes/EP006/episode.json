@@ -1,0 +1,49 @@
+{
+  "episode_id": "EP006",
+  "title_zh": "下雨天的魔法彩伞",
+  "title_en": "Magic Umbrella on a Rainy Day",
+  "age_group": "3-5",
+  "language_mode": "zh_guided_en_target",
+  "aspect_ratio": "16:9",
+  "target_duration_sec": 57,
+  "theme": "下雨天与彩虹",
+  "target_words": [
+    {
+      "word": "rain",
+      "phonetic": "/reɪn/",
+      "zh_meaning": "雨",
+      "syllables": "rain",
+      "prop_id": "PROP_RAIN"
+    },
+    {
+      "word": "umbrella",
+      "phonetic": "/ʌmˈbrel.ə/",
+      "zh_meaning": "雨伞",
+      "syllables": "um-brel-la",
+      "prop_id": "PROP_UMBRELLA"
+    },
+    {
+      "word": "rainbow",
+      "phonetic": "/ˈreɪn.bəʊ/",
+      "zh_meaning": "彩虹",
+      "syllables": "rain-bow",
+      "prop_id": "PROP_RAINBOW"
+    }
+  ],
+  "review_words": [
+    "red",
+    "blue",
+    "yellow"
+  ],
+  "target_pattern": "Look at the ...!",
+  "characters": [
+    "CHAR_BOBO",
+    "CHAR_MIMI"
+  ],
+  "stage": "rendered",
+  "gates": {
+    "text_approved": true,
+    "pilot_shots_approved": true,
+    "final_approved": false
+  }
+}

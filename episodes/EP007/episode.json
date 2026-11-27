@@ -1,0 +1,48 @@
+{
+  "episode_id": "EP007",
+  "title_zh": "指指我的小脸蛋",
+  "title_en": "Point to My Little Face",
+  "age_group": "3-5",
+  "language_mode": "zh_guided_en_target",
+  "aspect_ratio": "16:9",
+  "target_duration_sec": 57,
+  "theme": "认识五官",
+  "target_words": [
+    {
+      "word": "eyes",
+      "phonetic": "/aɪz/",
+      "zh_meaning": "眼睛",
+      "syllables": "eyes",
+      "prop_id": "PROP_EYES"
+    },
+    {
+      "word": "ears",
+      "phonetic": "/ɪəz/",
+      "zh_meaning": "耳朵",
+      "syllables": "ears",
+      "prop_id": "PROP_EARS"
+    },
+    {
+      "word": "nose",
+      "phonetic": "/nəʊz/",
+      "zh_meaning": "鼻子",
+      "syllables": "nose",
+      "prop_id": "PROP_NOSE"
+    }
+  ],
+  "review_words": [
+    "wash",
+    "clean"
+  ],
+  "target_pattern": "Touch your ...!",
+  "characters": [
+    "CHAR_BOBO",
+    "CHAR_MIMI"
+  ],
+  "stage": "rendered",
+  "gates": {
+    "text_approved": true,
+    "pilot_shots_approved": true,
+    "final_approved": false
+  }
+}

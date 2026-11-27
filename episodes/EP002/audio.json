@@ -1,0 +1,295 @@
+{
+  "episode_id": "EP002",
+  "bgm": {
+    "style": "cheerful acoustic ukulele and marimba, kids friendly",
+    "volume_db": -18,
+    "file_path": "assets/audio/bgm_kids_happy.wav"
+  },
+  "tracks": [
+    {
+      "line_id": "A001",
+      "shot_id": "S001",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "哇，今天草地上阳光暖暖的！波波和米米提着大篮子来野餐啦！",
+      "speech_rate": 0.92,
+      "emphasis_words": [],
+      "pause_after_sec": 0.4,
+      "audio_path": "assets/audio/A001.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A002",
+      "shot_id": "S002",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "快看！篮子里第一个藏着红彤彤的大苹果！",
+      "speech_rate": 0.92,
+      "emphasis_words": [
+        "apple"
+      ],
+      "pause_after_sec": 0.3,
+      "audio_path": "assets/audio/A002.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A003",
+      "shot_id": "S002",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "I like apple! Apple!",
+      "speech_rate": 0.8,
+      "emphasis_words": [
+        "apple"
+      ],
+      "pause_after_sec": 0.4,
+      "audio_path": "assets/audio/A003.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A004",
+      "shot_id": "S003",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "小朋友，你也喜欢脆脆的大苹果吗？大声读出来吧！",
+      "speech_rate": 0.92,
+      "emphasis_words": [
+        "apple"
+      ],
+      "pause_after_sec": 0.2,
+      "audio_path": "assets/audio/A004.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A005",
+      "shot_id": "S003",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Can you say apple?",
+      "speech_rate": 0.8,
+      "emphasis_words": [
+        "apple"
+      ],
+      "pause_after_sec": 2.5,
+      "audio_path": "assets/audio/A005.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A006",
+      "shot_id": "S004",
+      "speaker": "CHAR_BOBO",
+      "language": "zh-CN",
+      "text": "喂喂喂？这个黄色的弯弯电话怎么不响呀？",
+      "speech_rate": 0.95,
+      "emphasis_words": [
+        "banana"
+      ],
+      "pause_after_sec": 0.3,
+      "audio_path": "assets/audio/A006.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A007",
+      "shot_id": "S004",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "哈哈，波波！那不是电话，是甜甜的香蕉！",
+      "speech_rate": 0.92,
+      "emphasis_words": [
+        "banana"
+      ],
+      "pause_after_sec": 0.3,
+      "audio_path": "assets/audio/A007.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A008",
+      "shot_id": "S004",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "I like banana! Banana!",
+      "speech_rate": 0.8,
+      "emphasis_words": [
+        "banana"
+      ],
+      "pause_after_sec": 0.4,
+      "audio_path": "assets/audio/A008.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A009",
+      "shot_id": "S005",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "快来告诉波波，这是什么水果呀？",
+      "speech_rate": 0.92,
+      "emphasis_words": [
+        "banana"
+      ],
+      "pause_after_sec": 0.2,
+      "audio_path": "assets/audio/A009.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A010",
+      "shot_id": "S005",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Say banana!",
+      "speech_rate": 0.8,
+      "emphasis_words": [
+        "banana"
+      ],
+      "pause_after_sec": 2.5,
+      "audio_path": "assets/audio/A010.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A011",
+      "shot_id": "S006",
+      "speaker": "CHAR_BOBO",
+      "language": "zh-CN",
+      "text": "哎呀！我的小皮球滚跑啦！",
+      "speech_rate": 0.95,
+      "emphasis_words": [
+        "orange"
+      ],
+      "pause_after_sec": 0.3,
+      "audio_path": "assets/audio/A011.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A012",
+      "shot_id": "S006",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "哈哈，那是圆滚滚、香喷喷的大橙子！",
+      "speech_rate": 0.92,
+      "emphasis_words": [
+        "orange"
+      ],
+      "pause_after_sec": 0.3,
+      "audio_path": "assets/audio/A012.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A013",
+      "shot_id": "S006",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "I like orange! Orange!",
+      "speech_rate": 0.8,
+      "emphasis_words": [
+        "orange"
+      ],
+      "pause_after_sec": 0.4,
+      "audio_path": "assets/audio/A013.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A014",
+      "shot_id": "S007",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "哇，是老朋友小猴子接住了橙子！我们一起大声读橙子吧！",
+      "speech_rate": 0.92,
+      "emphasis_words": [
+        "orange"
+      ],
+      "pause_after_sec": 0.2,
+      "audio_path": "assets/audio/A014.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A015",
+      "shot_id": "S007",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Can you say orange?",
+      "speech_rate": 0.8,
+      "emphasis_words": [
+        "orange"
+      ],
+      "pause_after_sec": 2.5,
+      "audio_path": "assets/audio/A015.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A016",
+      "shot_id": "S008",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Yay! Good job! Look, monkey likes banana too!",
+      "speech_rate": 0.82,
+      "emphasis_words": [
+        "orange"
+      ],
+      "pause_after_sec": 0.4,
+      "audio_path": "assets/audio/A016.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A017",
+      "shot_id": "S008",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "你读得太棒啦，大家一起分享水果最开心！",
+      "speech_rate": 0.92,
+      "emphasis_words": [
+        "orange"
+      ],
+      "pause_after_sec": 0.3,
+      "audio_path": "assets/audio/A017.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A018",
+      "shot_id": "S009",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "今天野餐认识了三位水果好朋友！",
+      "speech_rate": 0.92,
+      "emphasis_words": [],
+      "pause_after_sec": 0.2,
+      "audio_path": "assets/audio/A018.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A019",
+      "shot_id": "S009",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Apple! Banana! Orange!",
+      "speech_rate": 0.78,
+      "emphasis_words": [],
+      "pause_after_sec": 0.4,
+      "audio_path": "assets/audio/A019.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A020",
+      "shot_id": "S010",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "宝宝今天真厉害，我们下集再一起玩！",
+      "speech_rate": 0.92,
+      "emphasis_words": [],
+      "pause_after_sec": 0.2,
+      "audio_path": "assets/audio/A020.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A021",
+      "shot_id": "S010",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Bye-bye!",
+      "speech_rate": 0.85,
+      "emphasis_words": [],
+      "pause_after_sec": 0.4,
+      "audio_path": "assets/audio/A021.mp3",
+      "status": "approved"
+    }
+  ],
+  "sfx": []
+}

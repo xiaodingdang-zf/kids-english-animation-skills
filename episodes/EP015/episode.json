@@ -1,0 +1,48 @@
+{
+  "episode_id": "EP015",
+  "title_zh": "阳光农场的新朋友",
+  "title_en": "Happy Farm Friends",
+  "age_group": "3-5",
+  "language_mode": "zh_guided_en_target",
+  "aspect_ratio": "16:9",
+  "target_duration_sec": 57,
+  "theme": "农场小动物",
+  "target_words": [
+    {
+      "word": "cat",
+      "phonetic": "/kæt/",
+      "zh_meaning": "小猫",
+      "syllables": "cat",
+      "prop_id": "PROP_CAT"
+    },
+    {
+      "word": "dog",
+      "phonetic": "/dɒɡ/",
+      "zh_meaning": "小狗",
+      "syllables": "dog",
+      "prop_id": "PROP_DOG"
+    },
+    {
+      "word": "duck",
+      "phonetic": "/dʌk/",
+      "zh_meaning": "小鸭子",
+      "syllables": "duck",
+      "prop_id": "PROP_DUCK"
+    }
+  ],
+  "review_words": [
+    "elephant",
+    "monkey"
+  ],
+  "target_pattern": "Hello, ...!",
+  "characters": [
+    "CHAR_BOBO",
+    "CHAR_MIMI"
+  ],
+  "stage": "rendered",
+  "gates": {
+    "text_approved": true,
+    "pilot_shots_approved": true,
+    "final_approved": false
+  }
+}

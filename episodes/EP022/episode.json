@@ -1,0 +1,49 @@
+{
+  "episode_id": "EP022",
+  "title_zh": "魔法小菜园的蔬菜",
+  "title_en": "Yummy Garden Veggies",
+  "age_group": "3-5",
+  "language_mode": "zh_guided_en_target",
+  "aspect_ratio": "16:9",
+  "target_duration_sec": 57,
+  "theme": "认识蔬菜",
+  "target_words": [
+    {
+      "word": "carrot",
+      "phonetic": "/ˈkær.ət/",
+      "zh_meaning": "胡萝卜",
+      "syllables": "car-rot",
+      "prop_id": "PROP_CARROT"
+    },
+    {
+      "word": "tomato",
+      "phonetic": "/təˈmɑː.təʊ/",
+      "zh_meaning": "西红柿",
+      "syllables": "to-ma-to",
+      "prop_id": "PROP_TOMATO"
+    },
+    {
+      "word": "corn",
+      "phonetic": "/kɔːn/",
+      "zh_meaning": "玉米",
+      "syllables": "corn",
+      "prop_id": "PROP_CORN"
+    }
+  ],
+  "review_words": [
+    "orange",
+    "red",
+    "yellow"
+  ],
+  "target_pattern": "Eat your ...!",
+  "characters": [
+    "CHAR_BOBO",
+    "CHAR_MIMI"
+  ],
+  "stage": "rendered",
+  "gates": {
+    "text_approved": true,
+    "pilot_shots_approved": true,
+    "final_approved": false
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "episode_id": "EP028",
+  "title_zh": "叮咚！小小音乐会",
+  "title_en": "Little Music Concert",
+  "age_group": "3-5",
+  "language_mode": "zh_guided_en_target",
+  "aspect_ratio": "16:9",
+  "target_duration_sec": 57,
+  "theme": "音乐与乐器",
+  "target_words": [
+    {
+      "word": "drum",
+      "phonetic": "/drʌm/",
+      "zh_meaning": "小鼓",
+      "syllables": "drum",
+      "prop_id": "PROP_DRUM"
+    },
+    {
+      "word": "bell",
+      "phonetic": "/bel/",
+      "zh_meaning": "铃铛",
+      "syllables": "bell",
+      "prop_id": "PROP_BELL"
+    },
+    {
+      "word": "sing",
+      "phonetic": "/sɪŋ/",
+      "zh_meaning": "唱歌",
+      "syllables": "sing",
+      "prop_id": "PROP_SING"
+    }
+  ],
+  "review_words": [
+    "dance",
+    "happy"
+  ],
+  "target_pattern": "Play the ...!",
+  "characters": [
+    "CHAR_BOBO",
+    "CHAR_MIMI"
+  ],
+  "stage": "rendered",
+  "gates": {
+    "text_approved": true,
+    "pilot_shots_approved": true,
+    "final_approved": false
+  }
+}

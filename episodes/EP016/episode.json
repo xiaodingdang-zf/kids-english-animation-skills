@@ -1,0 +1,48 @@
+{
+  "episode_id": "EP016",
+  "title_zh": "变变变！天气小魔法",
+  "title_en": "Magic Weather Day",
+  "age_group": "3-5",
+  "language_mode": "zh_guided_en_target",
+  "aspect_ratio": "16:9",
+  "target_duration_sec": 57,
+  "theme": "认识天气",
+  "target_words": [
+    {
+      "word": "sun",
+      "phonetic": "/sʌn/",
+      "zh_meaning": "太阳",
+      "syllables": "sun",
+      "prop_id": "PROP_SUN"
+    },
+    {
+      "word": "wind",
+      "phonetic": "/wɪnd/",
+      "zh_meaning": "风",
+      "syllables": "wind",
+      "prop_id": "PROP_WIND"
+    },
+    {
+      "word": "snow",
+      "phonetic": "/snəʊ/",
+      "zh_meaning": "雪",
+      "syllables": "snow",
+      "prop_id": "PROP_SNOW"
+    }
+  ],
+  "review_words": [
+    "rain",
+    "rainbow"
+  ],
+  "target_pattern": "Hello, ...!",
+  "characters": [
+    "CHAR_BOBO",
+    "CHAR_MIMI"
+  ],
+  "stage": "rendered",
+  "gates": {
+    "text_approved": true,
+    "pilot_shots_approved": true,
+    "final_approved": false
+  }
+}

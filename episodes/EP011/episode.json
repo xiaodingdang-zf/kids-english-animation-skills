@@ -1,0 +1,49 @@
+{
+  "episode_id": "EP011",
+  "title_zh": "滴滴叭叭！交通工具出发",
+  "title_en": "Beep Beep! Vehicles Go!",
+  "age_group": "3-5",
+  "language_mode": "zh_guided_en_target",
+  "aspect_ratio": "16:9",
+  "target_duration_sec": 56,
+  "theme": "交通工具",
+  "target_words": [
+    {
+      "word": "car",
+      "phonetic": "/kɑːr/",
+      "zh_meaning": "小汽车",
+      "syllables": "car",
+      "prop_id": "PROP_CAR"
+    },
+    {
+      "word": "bus",
+      "phonetic": "/bʌs/",
+      "zh_meaning": "公交车",
+      "syllables": "bus",
+      "prop_id": "PROP_BUS"
+    },
+    {
+      "word": "bike",
+      "phonetic": "/baɪk/",
+      "zh_meaning": "自行车",
+      "syllables": "bike",
+      "prop_id": "PROP_BIKE"
+    }
+  ],
+  "review_words": [
+    "red",
+    "yellow",
+    "blue"
+  ],
+  "target_pattern": "Go, ...!",
+  "characters": [
+    "CHAR_BOBO",
+    "CHAR_MIMI"
+  ],
+  "stage": "rendered",
+  "gates": {
+    "text_approved": true,
+    "pilot_shots_approved": true,
+    "final_approved": false
+  }
+}

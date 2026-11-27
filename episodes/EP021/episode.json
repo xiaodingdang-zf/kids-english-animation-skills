@@ -1,0 +1,48 @@
+{
+  "episode_id": "EP021",
+  "title_zh": "海底泡泡大冒险",
+  "title_en": "Under the Sea Bubbles",
+  "age_group": "3-5",
+  "language_mode": "zh_guided_en_target",
+  "aspect_ratio": "16:9",
+  "target_duration_sec": 57,
+  "theme": "海洋动物",
+  "target_words": [
+    {
+      "word": "fish",
+      "phonetic": "/fɪʃ/",
+      "zh_meaning": "小鱼",
+      "syllables": "fish",
+      "prop_id": "PROP_FISH"
+    },
+    {
+      "word": "whale",
+      "phonetic": "/weɪl/",
+      "zh_meaning": "鲸鱼",
+      "syllables": "whale",
+      "prop_id": "PROP_WHALE"
+    },
+    {
+      "word": "crab",
+      "phonetic": "/kræb/",
+      "zh_meaning": "小螃蟹",
+      "syllables": "crab",
+      "prop_id": "PROP_CRAB"
+    }
+  ],
+  "review_words": [
+    "blue",
+    "yellow"
+  ],
+  "target_pattern": "Swim, ...!",
+  "characters": [
+    "CHAR_BOBO",
+    "CHAR_MIMI"
+  ],
+  "stage": "rendered",
+  "gates": {
+    "text_approved": true,
+    "pilot_shots_approved": true,
+    "final_approved": false
+  }
+}

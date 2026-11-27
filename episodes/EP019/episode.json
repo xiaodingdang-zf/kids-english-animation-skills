@@ -1,0 +1,49 @@
+{
+  "episode_id": "EP019",
+  "title_zh": "数字小火车 4-5-6",
+  "title_en": "Choo-Choo Number Train 4-5-6",
+  "age_group": "3-5",
+  "language_mode": "zh_guided_en_target",
+  "aspect_ratio": "16:9",
+  "target_duration_sec": 57,
+  "theme": "数字启蒙 4-5-6",
+  "target_words": [
+    {
+      "word": "four",
+      "phonetic": "/fɔːr/",
+      "zh_meaning": "四",
+      "syllables": "four",
+      "prop_id": "PROP_NUM_FOUR"
+    },
+    {
+      "word": "five",
+      "phonetic": "/faɪv/",
+      "zh_meaning": "五",
+      "syllables": "five",
+      "prop_id": "PROP_NUM_FIVE"
+    },
+    {
+      "word": "six",
+      "phonetic": "/sɪks/",
+      "zh_meaning": "六",
+      "syllables": "six",
+      "prop_id": "PROP_NUM_SIX"
+    }
+  ],
+  "review_words": [
+    "one",
+    "two",
+    "three"
+  ],
+  "target_pattern": "Four, five, six!",
+  "characters": [
+    "CHAR_BOBO",
+    "CHAR_MIMI"
+  ],
+  "stage": "rendered",
+  "gates": {
+    "text_approved": true,
+    "pilot_shots_approved": true,
+    "final_approved": false
+  }
+}

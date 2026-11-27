@@ -1,0 +1,309 @@
+{
+  "episode_id": "EP015",
+  "bgm": {
+    "style": "cheerful acoustic ukulele and marimba, kids friendly",
+    "volume_db": -18,
+    "file_path": "assets/audio/bgm_kids_happy.wav"
+  },
+  "tracks": [
+    {
+      "line_id": "A001",
+      "shot_id": "S001",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "今天波波和米米来到阳光小农场啦，听听是谁在喵喵汪汪叫呀？",
+      "speech_rate": 0.92,
+      "emphasis_words": [],
+      "pause_after_sec": 0.4,
+      "audio_path": "assets/audio/A001.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A002",
+      "shot_id": "S002",
+      "speaker": "CHAR_MIMI",
+      "language": "zh-CN",
+      "text": "哈哈，这只小橘猫滚进毛线球里啦，喵喵！",
+      "speech_rate": 0.92,
+      "emphasis_words": [
+        "cat"
+      ],
+      "pause_after_sec": 0.3,
+      "audio_path": "assets/audio/A002.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A003",
+      "shot_id": "S002",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "爱玩毛线球的小猫咪，英文叫做 cat！",
+      "speech_rate": 0.92,
+      "emphasis_words": [
+        "cat"
+      ],
+      "pause_after_sec": 0.3,
+      "audio_path": "assets/audio/A003.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A004",
+      "shot_id": "S002",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Hello, cat! Meow, cat!",
+      "speech_rate": 0.8,
+      "emphasis_words": [
+        "cat"
+      ],
+      "pause_after_sec": 0.4,
+      "audio_path": "assets/audio/A004.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A005",
+      "shot_id": "S003",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "比出小猫胡须，大声跟着读 cat 吧！",
+      "speech_rate": 0.92,
+      "emphasis_words": [
+        "cat"
+      ],
+      "pause_after_sec": 0.2,
+      "audio_path": "assets/audio/A005.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A006",
+      "shot_id": "S003",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Can you say cat?",
+      "speech_rate": 0.8,
+      "emphasis_words": [
+        "cat"
+      ],
+      "pause_after_sec": 2.5,
+      "audio_path": "assets/audio/A006.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A007",
+      "shot_id": "S004",
+      "speaker": "CHAR_BOBO",
+      "language": "zh-CN",
+      "text": "汪汪！热情的小狗叼着皮球来找我玩啦！",
+      "speech_rate": 0.95,
+      "emphasis_words": [
+        "dog"
+      ],
+      "pause_after_sec": 0.3,
+      "audio_path": "assets/audio/A007.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A008",
+      "shot_id": "S004",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "爱摇尾巴的小狗狗，叫做 dog！",
+      "speech_rate": 0.92,
+      "emphasis_words": [
+        "dog"
+      ],
+      "pause_after_sec": 0.3,
+      "audio_path": "assets/audio/A008.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A009",
+      "shot_id": "S004",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Hello, dog! Woof, dog!",
+      "speech_rate": 0.8,
+      "emphasis_words": [
+        "dog"
+      ],
+      "pause_after_sec": 0.4,
+      "audio_path": "assets/audio/A009.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A010",
+      "shot_id": "S005",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "和小狗挥挥手，一起来读 dog 吧！",
+      "speech_rate": 0.92,
+      "emphasis_words": [
+        "dog"
+      ],
+      "pause_after_sec": 0.2,
+      "audio_path": "assets/audio/A010.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A011",
+      "shot_id": "S005",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Say dog!",
+      "speech_rate": 0.8,
+      "emphasis_words": [
+        "dog"
+      ],
+      "pause_after_sec": 2.5,
+      "audio_path": "assets/audio/A011.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A012",
+      "shot_id": "S006",
+      "speaker": "CHAR_BOBO",
+      "language": "zh-CN",
+      "text": "嘎嘎！我也学小鸭子摇摇摆摆走路啦！",
+      "speech_rate": 0.95,
+      "emphasis_words": [
+        "duck"
+      ],
+      "pause_after_sec": 0.3,
+      "audio_path": "assets/audio/A012.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A013",
+      "shot_id": "S006",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "嘎嘎叫、爱游泳的小鸭子，就是 duck！",
+      "speech_rate": 0.92,
+      "emphasis_words": [
+        "duck"
+      ],
+      "pause_after_sec": 0.3,
+      "audio_path": "assets/audio/A013.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A014",
+      "shot_id": "S006",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Hello, duck! Quack, duck!",
+      "speech_rate": 0.8,
+      "emphasis_words": [
+        "duck"
+      ],
+      "pause_after_sec": 0.4,
+      "audio_path": "assets/audio/A014.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A015",
+      "shot_id": "S007",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "扇扇小翅膀，大声读出 duck 吧！",
+      "speech_rate": 0.92,
+      "emphasis_words": [
+        "duck"
+      ],
+      "pause_after_sec": 0.2,
+      "audio_path": "assets/audio/A015.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A016",
+      "shot_id": "S007",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Can you say duck?",
+      "speech_rate": 0.8,
+      "emphasis_words": [
+        "duck"
+      ],
+      "pause_after_sec": 2.5,
+      "audio_path": "assets/audio/A016.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A017",
+      "shot_id": "S008",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Yay! Cat, dog, and duck! You are amazing!",
+      "speech_rate": 0.82,
+      "emphasis_words": [
+        "duck"
+      ],
+      "pause_after_sec": 0.4,
+      "audio_path": "assets/audio/A017.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A018",
+      "shot_id": "S008",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "哈哈，农场里的小动物们都超级喜欢你！",
+      "speech_rate": 0.92,
+      "emphasis_words": [
+        "duck"
+      ],
+      "pause_after_sec": 0.3,
+      "audio_path": "assets/audio/A018.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A019",
+      "shot_id": "S009",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "一起来复习今天的三个农场好朋友！",
+      "speech_rate": 0.92,
+      "emphasis_words": [],
+      "pause_after_sec": 0.2,
+      "audio_path": "assets/audio/A019.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A020",
+      "shot_id": "S009",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Cat! Dog! Duck!",
+      "speech_rate": 0.78,
+      "emphasis_words": [],
+      "pause_after_sec": 0.4,
+      "audio_path": "assets/audio/A020.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A021",
+      "shot_id": "S010",
+      "speaker": "NARRATOR_ZH",
+      "language": "zh-CN",
+      "text": "今天表现太棒啦，我们下集故事再见！",
+      "speech_rate": 0.92,
+      "emphasis_words": [],
+      "pause_after_sec": 0.2,
+      "audio_path": "assets/audio/A021.mp3",
+      "status": "approved"
+    },
+    {
+      "line_id": "A022",
+      "shot_id": "S010",
+      "speaker": "NARRATOR_EN",
+      "language": "en-US",
+      "text": "Bye-bye!",
+      "speech_rate": 0.85,
+      "emphasis_words": [],
+      "pause_after_sec": 0.4,
+      "audio_path": "assets/audio/A022.mp3",
+      "status": "approved"
+    }
+  ],
+  "sfx": []
+}

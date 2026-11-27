@@ -1,0 +1,49 @@
+{
+  "episode_id": "EP027",
+  "title_zh": "超级水果奶昔",
+  "title_en": "Super Fruit Smoothie",
+  "age_group": "3-5",
+  "language_mode": "zh_guided_en_target",
+  "aspect_ratio": "16:9",
+  "target_duration_sec": 57,
+  "theme": "水果大联欢",
+  "target_words": [
+    {
+      "word": "pear",
+      "phonetic": "/peər/",
+      "zh_meaning": "梨",
+      "syllables": "pear",
+      "prop_id": "PROP_PEAR"
+    },
+    {
+      "word": "grape",
+      "phonetic": "/ɡreɪp/",
+      "zh_meaning": "葡萄",
+      "syllables": "grape",
+      "prop_id": "PROP_GRAPE"
+    },
+    {
+      "word": "peach",
+      "phonetic": "/piːtʃ/",
+      "zh_meaning": "桃子",
+      "syllables": "peach",
+      "prop_id": "PROP_PEACH"
+    }
+  ],
+  "review_words": [
+    "apple",
+    "banana",
+    "milk"
+  ],
+  "target_pattern": "Mix the ...!",
+  "characters": [
+    "CHAR_BOBO",
+    "CHAR_MIMI"
+  ],
+  "stage": "rendered",
+  "gates": {
+    "text_approved": true,
+    "pilot_shots_approved": true,
+    "final_approved": false
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "episode_id": "EP004",
+  "title_zh": "泡泡怪兽爱刷牙",
+  "title_en": "Bubble Monster Brushes Teeth",
+  "age_group": "3-5",
+  "language_mode": "zh_guided_en_target",
+  "aspect_ratio": "16:9",
+  "target_duration_sec": 57,
+  "theme": "快乐刷牙洗脸",
+  "target_words": [
+    {
+      "word": "brush",
+      "phonetic": "/brʌʃ/",
+      "zh_meaning": "刷牙",
+      "syllables": "brush",
+      "prop_id": "PROP_TOOTHBRUSH"
+    },
+    {
+      "word": "wash",
+      "phonetic": "/wɒʃ/",
+      "zh_meaning": "洗脸洗手",
+      "syllables": "wash",
+      "prop_id": "PROP_SOAP_BUBBLES"
+    },
+    {
+      "word": "clean",
+      "phonetic": "/kliːn/",
+      "zh_meaning": "干净的",
+      "syllables": "clean",
+      "prop_id": "PROP_SPARKLE_MIRROR"
+    }
+  ],
+  "review_words": [
+    "lion"
+  ],
+  "target_pattern": "Let's ...!",
+  "characters": [
+    "CHAR_BOBO",
+    "CHAR_MIMI"
+  ],
+  "stage": "rendered",
+  "gates": {
+    "text_approved": true,
+    "pilot_shots_approved": true,
+    "final_approved": false
+  }
+}

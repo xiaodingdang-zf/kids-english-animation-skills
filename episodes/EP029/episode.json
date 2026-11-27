@@ -1,0 +1,49 @@
+{
+  "episode_id": "EP029",
+  "title_zh": "小小魔法厨师",
+  "title_en": "Little Magic Chefs",
+  "age_group": "3-5",
+  "language_mode": "zh_guided_en_target",
+  "aspect_ratio": "16:9",
+  "target_duration_sec": 56,
+  "theme": "厨房餐具",
+  "target_words": [
+    {
+      "word": "bowl",
+      "phonetic": "/bəʊl/",
+      "zh_meaning": "碗",
+      "syllables": "bowl",
+      "prop_id": "PROP_BOWL"
+    },
+    {
+      "word": "spoon",
+      "phonetic": "/spuːn/",
+      "zh_meaning": "勺子",
+      "syllables": "spoon",
+      "prop_id": "PROP_SPOON"
+    },
+    {
+      "word": "cup",
+      "phonetic": "/kʌp/",
+      "zh_meaning": "杯子",
+      "syllables": "cup",
+      "prop_id": "PROP_CUP"
+    }
+  ],
+  "review_words": [
+    "milk",
+    "egg",
+    "cake"
+  ],
+  "target_pattern": "Pass the ...!",
+  "characters": [
+    "CHAR_BOBO",
+    "CHAR_MIMI"
+  ],
+  "stage": "rendered",
+  "gates": {
+    "text_approved": true,
+    "pilot_shots_approved": true,
+    "final_approved": false
+  }
+}

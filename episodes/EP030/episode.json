@@ -1,0 +1,49 @@
+{
+  "episode_id": "EP030",
+  "title_zh": "波波和米米的快乐大派对",
+  "title_en": "Bobo & Mimi's Happy World Party",
+  "age_group": "3-5",
+  "language_mode": "zh_guided_en_target",
+  "aspect_ratio": "16:9",
+  "target_duration_sec": 58,
+  "theme": "30集大收官·友谊与分享",
+  "target_words": [
+    {
+      "word": "friend",
+      "phonetic": "/frend/",
+      "zh_meaning": "好朋友",
+      "syllables": "friend",
+      "prop_id": "PROP_FRIEND"
+    },
+    {
+      "word": "share",
+      "phonetic": "/ʃeər/",
+      "zh_meaning": "分享",
+      "syllables": "share",
+      "prop_id": "PROP_SHARE"
+    },
+    {
+      "word": "love",
+      "phonetic": "/lʌv/",
+      "zh_meaning": "爱",
+      "syllables": "love",
+      "prop_id": "PROP_LOVE"
+    }
+  ],
+  "review_words": [
+    "happy",
+    "cake",
+    "rainbow"
+  ],
+  "target_pattern": "Let's share!",
+  "characters": [
+    "CHAR_BOBO",
+    "CHAR_MIMI"
+  ],
+  "stage": "rendered",
+  "gates": {
+    "text_approved": true,
+    "pilot_shots_approved": true,
+    "final_approved": false
+  }
+}

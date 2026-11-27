@@ -1,0 +1,27 @@
+{
+  "selected_style": "A_watercolor_storybook",
+  "style_anchor_en": "warm children's watercolor picture book 2D illustration, soft pastel colors, gentle hand-painted outlines, rounded cute shapes, clean uncluttered sunny background, cozy joyful vibe",
+  "props": [
+    {
+      "prop_id": "PROP_ELEPHANT",
+      "word": "elephant",
+      "zh_meaning": "大象",
+      "prompt_snippet": "a friendly chubby baby blue-grey elephant with big floppy ears, a cute curved trunk, and a gentle happy smile, picture-book style",
+      "ref_image_path": ""
+    },
+    {
+      "prop_id": "PROP_MONKEY",
+      "word": "monkey",
+      "zh_meaning": "猴子",
+      "prompt_snippet": "a playful cute warm-brown baby monkey with a curly tail, big bright eyes, and a cheeky grin, picture-book style",
+      "ref_image_path": ""
+    },
+    {
+      "prop_id": "PROP_LION",
+      "word": "lion",
+      "zh_meaning": "狮子",
+      "prompt_snippet": "a friendly cuddly golden baby lion with a fluffy round orange-yellow mane like a sunflower and a sleepy warm smile, picture-book style",
+      "ref_image_path": ""
+    }
+  ]
+}

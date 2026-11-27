@@ -1,0 +1,1196 @@
+{
+  "series_name": "小熊波波的快乐英语冒险",
+  "age_group": "3-5",
+  "language_mode": "zh_guided_en_target",
+  "vocabulary_bank": [
+    {
+      "word": "elephant",
+      "phonetic": "/ˈel.ɪ.fənt/",
+      "zh_meaning": "大象",
+      "introduced_in": "EP001",
+      "reviewed_in": [
+        "EP003",
+        "EP015"
+      ]
+    },
+    {
+      "word": "monkey",
+      "phonetic": "/ˈmʌŋ.ki/",
+      "zh_meaning": "猴子",
+      "introduced_in": "EP001",
+      "reviewed_in": [
+        "EP002",
+        "EP015"
+      ]
+    },
+    {
+      "word": "lion",
+      "phonetic": "/ˈlaɪ.ən/",
+      "zh_meaning": "狮子",
+      "introduced_in": "EP001",
+      "reviewed_in": [
+        "EP004"
+      ]
+    },
+    {
+      "word": "apple",
+      "phonetic": "/ˈæp.əl/",
+      "zh_meaning": "苹果",
+      "introduced_in": "EP002",
+      "reviewed_in": [
+        "EP005",
+        "EP008",
+        "EP012",
+        "EP027"
+      ]
+    },
+    {
+      "word": "banana",
+      "phonetic": "/bəˈnɑː.nə/",
+      "zh_meaning": "香蕉",
+      "introduced_in": "EP002",
+      "reviewed_in": [
+        "EP005",
+        "EP008",
+        "EP027"
+      ]
+    },
+    {
+      "word": "orange",
+      "phonetic": "/ˈɒr.ɪndʒ/",
+      "zh_meaning": "橙子",
+      "introduced_in": "EP002",
+      "reviewed_in": [
+        "EP022"
+      ]
+    },
+    {
+      "word": "red",
+      "phonetic": "/red/",
+      "zh_meaning": "红色",
+      "introduced_in": "EP003",
+      "reviewed_in": [
+        "EP006",
+        "EP009",
+        "EP011",
+        "EP018",
+        "EP022",
+        "EP023"
+      ]
+    },
+    {
+      "word": "blue",
+      "phonetic": "/bluː/",
+      "zh_meaning": "蓝色",
+      "introduced_in": "EP003",
+      "reviewed_in": [
+        "EP006",
+        "EP009",
+        "EP011",
+        "EP018",
+        "EP021",
+        "EP023"
+      ]
+    },
+    {
+      "word": "yellow",
+      "phonetic": "/ˈjel.əʊ/",
+      "zh_meaning": "黄色",
+      "introduced_in": "EP003",
+      "reviewed_in": [
+        "EP006",
+        "EP011",
+        "EP018",
+        "EP021",
+        "EP022"
+      ]
+    },
+    {
+      "word": "brush",
+      "phonetic": "/brʌʃ/",
+      "zh_meaning": "刷牙",
+      "introduced_in": "EP004",
+      "reviewed_in": []
+    },
+    {
+      "word": "wash",
+      "phonetic": "/wɒʃ/",
+      "zh_meaning": "洗脸洗手",
+      "introduced_in": "EP004",
+      "reviewed_in": [
+        "EP007"
+      ]
+    },
+    {
+      "word": "clean",
+      "phonetic": "/kliːn/",
+      "zh_meaning": "干净的",
+      "introduced_in": "EP004",
+      "reviewed_in": [
+        "EP007"
+      ]
+    },
+    {
+      "word": "one",
+      "phonetic": "/wʌn/",
+      "zh_meaning": "一",
+      "introduced_in": "EP005",
+      "reviewed_in": [
+        "EP010",
+        "EP014",
+        "EP019"
+      ]
+    },
+    {
+      "word": "two",
+      "phonetic": "/tuː/",
+      "zh_meaning": "二",
+      "introduced_in": "EP005",
+      "reviewed_in": [
+        "EP010",
+        "EP014",
+        "EP019"
+      ]
+    },
+    {
+      "word": "three",
+      "phonetic": "/θriː/",
+      "zh_meaning": "三",
+      "introduced_in": "EP005",
+      "reviewed_in": [
+        "EP010",
+        "EP014",
+        "EP019"
+      ]
+    },
+    {
+      "word": "rain",
+      "phonetic": "/reɪn/",
+      "zh_meaning": "雨",
+      "introduced_in": "EP006",
+      "reviewed_in": [
+        "EP016"
+      ]
+    },
+    {
+      "word": "umbrella",
+      "phonetic": "/ʌmˈbrel.ə/",
+      "zh_meaning": "雨伞",
+      "introduced_in": "EP006",
+      "reviewed_in": []
+    },
+    {
+      "word": "rainbow",
+      "phonetic": "/ˈreɪn.bəʊ/",
+      "zh_meaning": "彩虹",
+      "introduced_in": "EP006",
+      "reviewed_in": [
+        "EP016",
+        "EP030"
+      ]
+    },
+    {
+      "word": "eyes",
+      "phonetic": "/aɪz/",
+      "zh_meaning": "眼睛",
+      "introduced_in": "EP007",
+      "reviewed_in": []
+    },
+    {
+      "word": "ears",
+      "phonetic": "/ɪəz/",
+      "zh_meaning": "耳朵",
+      "introduced_in": "EP007",
+      "reviewed_in": []
+    },
+    {
+      "word": "nose",
+      "phonetic": "/nəʊz/",
+      "zh_meaning": "鼻子",
+      "introduced_in": "EP007",
+      "reviewed_in": []
+    },
+    {
+      "word": "milk",
+      "phonetic": "/mɪlk/",
+      "zh_meaning": "牛奶",
+      "introduced_in": "EP008",
+      "reviewed_in": [
+        "EP013",
+        "EP027",
+        "EP029"
+      ]
+    },
+    {
+      "word": "egg",
+      "phonetic": "/eɡ/",
+      "zh_meaning": "鸡蛋",
+      "introduced_in": "EP008",
+      "reviewed_in": [
+        "EP029"
+      ]
+    },
+    {
+      "word": "cake",
+      "phonetic": "/keɪk/",
+      "zh_meaning": "小蛋糕",
+      "introduced_in": "EP008",
+      "reviewed_in": [
+        "EP012",
+        "EP013",
+        "EP020",
+        "EP029",
+        "EP030"
+      ]
+    },
+    {
+      "word": "hat",
+      "phonetic": "/hæt/",
+      "zh_meaning": "帽子",
+      "introduced_in": "EP009",
+      "reviewed_in": []
+    },
+    {
+      "word": "shoes",
+      "phonetic": "/ʃuːz/",
+      "zh_meaning": "鞋子",
+      "introduced_in": "EP009",
+      "reviewed_in": []
+    },
+    {
+      "word": "coat",
+      "phonetic": "/kəʊt/",
+      "zh_meaning": "外套",
+      "introduced_in": "EP009",
+      "reviewed_in": []
+    },
+    {
+      "word": "moon",
+      "phonetic": "/muːn/",
+      "zh_meaning": "月亮",
+      "introduced_in": "EP010",
+      "reviewed_in": []
+    },
+    {
+      "word": "star",
+      "phonetic": "/stɑːr/",
+      "zh_meaning": "星星",
+      "introduced_in": "EP010",
+      "reviewed_in": []
+    },
+    {
+      "word": "sleep",
+      "phonetic": "/sliːp/",
+      "zh_meaning": "睡觉",
+      "introduced_in": "EP010",
+      "reviewed_in": [
+        "EP026"
+      ]
+    },
+    {
+      "word": "car",
+      "phonetic": "/kɑːr/",
+      "zh_meaning": "小汽车",
+      "introduced_in": "EP011",
+      "reviewed_in": []
+    },
+    {
+      "word": "bus",
+      "phonetic": "/bʌs/",
+      "zh_meaning": "公交车",
+      "introduced_in": "EP011",
+      "reviewed_in": []
+    },
+    {
+      "word": "bike",
+      "phonetic": "/baɪk/",
+      "zh_meaning": "自行车",
+      "introduced_in": "EP011",
+      "reviewed_in": []
+    },
+    {
+      "word": "happy",
+      "phonetic": "/ˈhæp.i/",
+      "zh_meaning": "开心的",
+      "introduced_in": "EP012",
+      "reviewed_in": [
+        "EP020",
+        "EP028",
+        "EP030"
+      ]
+    },
+    {
+      "word": "sad",
+      "phonetic": "/sæd/",
+      "zh_meaning": "难过的",
+      "introduced_in": "EP012",
+      "reviewed_in": []
+    },
+    {
+      "word": "angry",
+      "phonetic": "/ˈæŋ.ɡri/",
+      "zh_meaning": "生气的",
+      "introduced_in": "EP012",
+      "reviewed_in": []
+    },
+    {
+      "word": "mom",
+      "phonetic": "/mɒm/",
+      "zh_meaning": "妈妈",
+      "introduced_in": "EP013",
+      "reviewed_in": []
+    },
+    {
+      "word": "dad",
+      "phonetic": "/dæd/",
+      "zh_meaning": "爸爸",
+      "introduced_in": "EP013",
+      "reviewed_in": []
+    },
+    {
+      "word": "baby",
+      "phonetic": "/ˈbeɪ.bi/",
+      "zh_meaning": "小宝宝",
+      "introduced_in": "EP013",
+      "reviewed_in": []
+    },
+    {
+      "word": "ball",
+      "phonetic": "/bɔːl/",
+      "zh_meaning": "皮球",
+      "introduced_in": "EP014",
+      "reviewed_in": []
+    },
+    {
+      "word": "doll",
+      "phonetic": "/dɒl/",
+      "zh_meaning": "布娃娃",
+      "introduced_in": "EP014",
+      "reviewed_in": []
+    },
+    {
+      "word": "kite",
+      "phonetic": "/kaɪt/",
+      "zh_meaning": "风筝",
+      "introduced_in": "EP014",
+      "reviewed_in": []
+    },
+    {
+      "word": "cat",
+      "phonetic": "/kæt/",
+      "zh_meaning": "小猫",
+      "introduced_in": "EP015",
+      "reviewed_in": [
+        "EP017"
+      ]
+    },
+    {
+      "word": "dog",
+      "phonetic": "/dɒɡ/",
+      "zh_meaning": "小狗",
+      "introduced_in": "EP015",
+      "reviewed_in": [
+        "EP017"
+      ]
+    },
+    {
+      "word": "duck",
+      "phonetic": "/dʌk/",
+      "zh_meaning": "小鸭子",
+      "introduced_in": "EP015",
+      "reviewed_in": [
+        "EP017"
+      ]
+    },
+    {
+      "word": "sun",
+      "phonetic": "/sʌn/",
+      "zh_meaning": "太阳",
+      "introduced_in": "EP016",
+      "reviewed_in": [
+        "EP024"
+      ]
+    },
+    {
+      "word": "wind",
+      "phonetic": "/wɪnd/",
+      "zh_meaning": "风",
+      "introduced_in": "EP016",
+      "reviewed_in": [
+        "EP024"
+      ]
+    },
+    {
+      "word": "snow",
+      "phonetic": "/snəʊ/",
+      "zh_meaning": "雪",
+      "introduced_in": "EP016",
+      "reviewed_in": []
+    },
+    {
+      "word": "run",
+      "phonetic": "/rʌn/",
+      "zh_meaning": "跑",
+      "introduced_in": "EP017",
+      "reviewed_in": []
+    },
+    {
+      "word": "jump",
+      "phonetic": "/dʒʌmp/",
+      "zh_meaning": "跳",
+      "introduced_in": "EP017",
+      "reviewed_in": []
+    },
+    {
+      "word": "dance",
+      "phonetic": "/dɑːns/",
+      "zh_meaning": "跳舞",
+      "introduced_in": "EP017",
+      "reviewed_in": [
+        "EP028"
+      ]
+    },
+    {
+      "word": "circle",
+      "phonetic": "/ˈsɜː.kəl/",
+      "zh_meaning": "圆形",
+      "introduced_in": "EP018",
+      "reviewed_in": [
+        "EP023"
+      ]
+    },
+    {
+      "word": "square",
+      "phonetic": "/skweər/",
+      "zh_meaning": "正方形",
+      "introduced_in": "EP018",
+      "reviewed_in": []
+    },
+    {
+      "word": "triangle",
+      "phonetic": "/ˈtraɪ.æŋ.ɡəl/",
+      "zh_meaning": "三角形",
+      "introduced_in": "EP018",
+      "reviewed_in": []
+    },
+    {
+      "word": "four",
+      "phonetic": "/fɔːr/",
+      "zh_meaning": "四",
+      "introduced_in": "EP019",
+      "reviewed_in": [
+        "EP025"
+      ]
+    },
+    {
+      "word": "five",
+      "phonetic": "/faɪv/",
+      "zh_meaning": "五",
+      "introduced_in": "EP019",
+      "reviewed_in": [
+        "EP025"
+      ]
+    },
+    {
+      "word": "six",
+      "phonetic": "/sɪks/",
+      "zh_meaning": "六",
+      "introduced_in": "EP019",
+      "reviewed_in": [
+        "EP025"
+      ]
+    },
+    {
+      "word": "gift",
+      "phonetic": "/ɡɪft/",
+      "zh_meaning": "礼物",
+      "introduced_in": "EP020",
+      "reviewed_in": []
+    },
+    {
+      "word": "candle",
+      "phonetic": "/ˈkæn.dəl/",
+      "zh_meaning": "蜡烛",
+      "introduced_in": "EP020",
+      "reviewed_in": []
+    },
+    {
+      "word": "wish",
+      "phonetic": "/wɪʃ/",
+      "zh_meaning": "许愿",
+      "introduced_in": "EP020",
+      "reviewed_in": []
+    },
+    {
+      "word": "fish",
+      "phonetic": "/fɪʃ/",
+      "zh_meaning": "小鱼",
+      "introduced_in": "EP021",
+      "reviewed_in": []
+    },
+    {
+      "word": "whale",
+      "phonetic": "/weɪl/",
+      "zh_meaning": "鲸鱼",
+      "introduced_in": "EP021",
+      "reviewed_in": []
+    },
+    {
+      "word": "crab",
+      "phonetic": "/kræb/",
+      "zh_meaning": "小螃蟹",
+      "introduced_in": "EP021",
+      "reviewed_in": []
+    },
+    {
+      "word": "carrot",
+      "phonetic": "/ˈkær.ət/",
+      "zh_meaning": "胡萝卜",
+      "introduced_in": "EP022",
+      "reviewed_in": []
+    },
+    {
+      "word": "tomato",
+      "phonetic": "/təˈmɑː.təʊ/",
+      "zh_meaning": "西红柿",
+      "introduced_in": "EP022",
+      "reviewed_in": []
+    },
+    {
+      "word": "corn",
+      "phonetic": "/kɔːn/",
+      "zh_meaning": "玉米",
+      "introduced_in": "EP022",
+      "reviewed_in": []
+    },
+    {
+      "word": "bag",
+      "phonetic": "/bæɡ/",
+      "zh_meaning": "书包",
+      "introduced_in": "EP023",
+      "reviewed_in": []
+    },
+    {
+      "word": "book",
+      "phonetic": "/bʊk/",
+      "zh_meaning": "书",
+      "introduced_in": "EP023",
+      "reviewed_in": [
+        "EP026"
+      ]
+    },
+    {
+      "word": "pen",
+      "phonetic": "/pen/",
+      "zh_meaning": "笔",
+      "introduced_in": "EP023",
+      "reviewed_in": []
+    },
+    {
+      "word": "tree",
+      "phonetic": "/triː/",
+      "zh_meaning": "大树",
+      "introduced_in": "EP024",
+      "reviewed_in": []
+    },
+    {
+      "word": "flower",
+      "phonetic": "/ˈflaʊ.ər/",
+      "zh_meaning": "花朵",
+      "introduced_in": "EP024",
+      "reviewed_in": []
+    },
+    {
+      "word": "bird",
+      "phonetic": "/bɜːd/",
+      "zh_meaning": "小鸟",
+      "introduced_in": "EP024",
+      "reviewed_in": []
+    },
+    {
+      "word": "seven",
+      "phonetic": "/ˈsev.ən/",
+      "zh_meaning": "七",
+      "introduced_in": "EP025",
+      "reviewed_in": []
+    },
+    {
+      "word": "eight",
+      "phonetic": "/eɪt/",
+      "zh_meaning": "八",
+      "introduced_in": "EP025",
+      "reviewed_in": []
+    },
+    {
+      "word": "nine",
+      "phonetic": "/naɪn/",
+      "zh_meaning": "九",
+      "introduced_in": "EP025",
+      "reviewed_in": []
+    },
+    {
+      "word": "bed",
+      "phonetic": "/bed/",
+      "zh_meaning": "小床",
+      "introduced_in": "EP026",
+      "reviewed_in": []
+    },
+    {
+      "word": "chair",
+      "phonetic": "/tʃeər/",
+      "zh_meaning": "椅子",
+      "introduced_in": "EP026",
+      "reviewed_in": []
+    },
+    {
+      "word": "table",
+      "phonetic": "/ˈteɪ.bəl/",
+      "zh_meaning": "桌子",
+      "introduced_in": "EP026",
+      "reviewed_in": []
+    },
+    {
+      "word": "pear",
+      "phonetic": "/peər/",
+      "zh_meaning": "梨",
+      "introduced_in": "EP027",
+      "reviewed_in": []
+    },
+    {
+      "word": "grape",
+      "phonetic": "/ɡreɪp/",
+      "zh_meaning": "葡萄",
+      "introduced_in": "EP027",
+      "reviewed_in": []
+    },
+    {
+      "word": "peach",
+      "phonetic": "/piːtʃ/",
+      "zh_meaning": "桃子",
+      "introduced_in": "EP027",
+      "reviewed_in": []
+    },
+    {
+      "word": "drum",
+      "phonetic": "/drʌm/",
+      "zh_meaning": "小鼓",
+      "introduced_in": "EP028",
+      "reviewed_in": []
+    },
+    {
+      "word": "bell",
+      "phonetic": "/bel/",
+      "zh_meaning": "铃铛",
+      "introduced_in": "EP028",
+      "reviewed_in": []
+    },
+    {
+      "word": "sing",
+      "phonetic": "/sɪŋ/",
+      "zh_meaning": "唱歌",
+      "introduced_in": "EP028",
+      "reviewed_in": []
+    },
+    {
+      "word": "bowl",
+      "phonetic": "/bəʊl/",
+      "zh_meaning": "碗",
+      "introduced_in": "EP029",
+      "reviewed_in": []
+    },
+    {
+      "word": "spoon",
+      "phonetic": "/spuːn/",
+      "zh_meaning": "勺子",
+      "introduced_in": "EP029",
+      "reviewed_in": []
+    },
+    {
+      "word": "cup",
+      "phonetic": "/kʌp/",
+      "zh_meaning": "杯子",
+      "introduced_in": "EP029",
+      "reviewed_in": []
+    },
+    {
+      "word": "friend",
+      "phonetic": "/frend/",
+      "zh_meaning": "好朋友",
+      "introduced_in": "EP030",
+      "reviewed_in": []
+    },
+    {
+      "word": "share",
+      "phonetic": "/ʃeər/",
+      "zh_meaning": "分享",
+      "introduced_in": "EP030",
+      "reviewed_in": []
+    },
+    {
+      "word": "love",
+      "phonetic": "/lʌv/",
+      "zh_meaning": "爱",
+      "introduced_in": "EP030",
+      "reviewed_in": []
+    }
+  ],
+  "episodes": [
+    {
+      "episode_id": "EP001",
+      "theme": "去动物园",
+      "target_words": [
+        "elephant",
+        "monkey",
+        "lion"
+      ],
+      "review_words": [],
+      "target_pattern": "Look! A ...!",
+      "status": "storyboard_ready"
+    },
+    {
+      "episode_id": "EP002",
+      "theme": "水果野餐",
+      "target_words": [
+        "apple",
+        "banana",
+        "orange"
+      ],
+      "review_words": [
+        "monkey"
+      ],
+      "target_pattern": "I like ...!",
+      "status": "storyboard_ready"
+    },
+    {
+      "episode_id": "EP003",
+      "theme": "彩虹颜色",
+      "target_words": [
+        "red",
+        "blue",
+        "yellow"
+      ],
+      "review_words": [
+        "elephant"
+      ],
+      "target_pattern": "It is ...!",
+      "status": "storyboard_ready"
+    },
+    {
+      "episode_id": "EP004",
+      "theme": "快乐刷牙洗脸",
+      "target_words": [
+        "brush",
+        "wash",
+        "clean"
+      ],
+      "review_words": [
+        "lion"
+      ],
+      "target_pattern": "Let's ...!",
+      "status": "storyboard_ready"
+    },
+    {
+      "episode_id": "EP005",
+      "theme": "数字启蒙 1-2-3",
+      "target_words": [
+        "one",
+        "two",
+        "three"
+      ],
+      "review_words": [
+        "apple",
+        "banana"
+      ],
+      "target_pattern": "One, two, three!",
+      "status": "storyboard_ready"
+    },
+    {
+      "episode_id": "EP006",
+      "theme": "下雨天与彩虹",
+      "target_words": [
+        "rain",
+        "umbrella",
+        "rainbow"
+      ],
+      "review_words": [
+        "red",
+        "blue",
+        "yellow"
+      ],
+      "target_pattern": "Look at the ...!",
+      "status": "storyboard_ready"
+    },
+    {
+      "episode_id": "EP007",
+      "theme": "认识五官",
+      "target_words": [
+        "eyes",
+        "ears",
+        "nose"
+      ],
+      "review_words": [
+        "wash",
+        "clean"
+      ],
+      "target_pattern": "Touch your ...!",
+      "status": "storyboard_ready"
+    },
+    {
+      "episode_id": "EP008",
+      "theme": "快乐吃早餐",
+      "target_words": [
+        "milk",
+        "egg",
+        "cake"
+      ],
+      "review_words": [
+        "apple",
+        "banana"
+      ],
+      "target_pattern": "Yummy ...!",
+      "status": "storyboard_ready"
+    },
+    {
+      "episode_id": "EP009",
+      "theme": "自己穿衣服",
+      "target_words": [
+        "hat",
+        "shoes",
+        "coat"
+      ],
+      "review_words": [
+        "red",
+        "blue"
+      ],
+      "target_pattern": "Put on your ...!",
+      "status": "storyboard_ready"
+    },
+    {
+      "episode_id": "EP010",
+      "theme": "睡前晚安绘本",
+      "target_words": [
+        "moon",
+        "star",
+        "sleep"
+      ],
+      "review_words": [
+        "one",
+        "two",
+        "three"
+      ],
+      "target_pattern": "Good night, ...!",
+      "status": "storyboard_ready"
+    },
+    {
+      "episode_id": "EP011",
+      "theme": "交通工具",
+      "target_words": [
+        "car",
+        "bus",
+        "bike"
+      ],
+      "review_words": [
+        "red",
+        "yellow",
+        "blue"
+      ],
+      "target_pattern": "Go, ...!",
+      "status": "storyboard_ready"
+    },
+    {
+      "episode_id": "EP012",
+      "theme": "认识情绪",
+      "target_words": [
+        "happy",
+        "sad",
+        "angry"
+      ],
+      "review_words": [
+        "cake",
+        "apple"
+      ],
+      "target_pattern": "I am ...!",
+      "status": "storyboard_ready"
+    },
+    {
+      "episode_id": "EP013",
+      "theme": "家庭成员",
+      "target_words": [
+        "mom",
+        "dad",
+        "baby"
+      ],
+      "review_words": [
+        "milk",
+        "cake"
+      ],
+      "target_pattern": "I love ...!",
+      "status": "storyboard_ready"
+    },
+    {
+      "episode_id": "EP014",
+      "theme": "好玩玩具",
+      "target_words": [
+        "ball",
+        "doll",
+        "kite"
+      ],
+      "review_words": [
+        "one",
+        "two",
+        "three"
+      ],
+      "target_pattern": "Play with the ...!",
+      "status": "storyboard_ready"
+    },
+    {
+      "episode_id": "EP015",
+      "theme": "农场小动物",
+      "target_words": [
+        "cat",
+        "dog",
+        "duck"
+      ],
+      "review_words": [
+        "elephant",
+        "monkey"
+      ],
+      "target_pattern": "Hello, ...!",
+      "status": "storyboard_ready"
+    },
+    {
+      "episode_id": "EP016",
+      "theme": "认识天气",
+      "target_words": [
+        "sun",
+        "wind",
+        "snow"
+      ],
+      "review_words": [
+        "rain",
+        "rainbow"
+      ],
+      "target_pattern": "Hello, ...!",
+      "status": "storyboard_ready"
+    },
+    {
+      "episode_id": "EP017",
+      "theme": "快乐做运动",
+      "target_words": [
+        "run",
+        "jump",
+        "dance"
+      ],
+      "review_words": [
+        "cat",
+        "dog",
+        "duck"
+      ],
+      "target_pattern": "I can ...!",
+      "status": "storyboard_ready"
+    },
+    {
+      "episode_id": "EP018",
+      "theme": "认识基础形状",
+      "target_words": [
+        "circle",
+        "square",
+        "triangle"
+      ],
+      "review_words": [
+        "red",
+        "blue",
+        "yellow"
+      ],
+      "target_pattern": "It's a ...!",
+      "status": "storyboard_ready"
+    },
+    {
+      "episode_id": "EP019",
+      "theme": "数字启蒙 4-5-6",
+      "target_words": [
+        "four",
+        "five",
+        "six"
+      ],
+      "review_words": [
+        "one",
+        "two",
+        "three"
+      ],
+      "target_pattern": "Four, five, six!",
+      "status": "storyboard_ready"
+    },
+    {
+      "episode_id": "EP020",
+      "theme": "生日派对大收官",
+      "target_words": [
+        "gift",
+        "candle",
+        "wish"
+      ],
+      "review_words": [
+        "cake",
+        "happy"
+      ],
+      "target_pattern": "Happy birthday!",
+      "status": "storyboard_ready"
+    },
+    {
+      "episode_id": "EP021",
+      "theme": "海洋动物",
+      "target_words": [
+        "fish",
+        "whale",
+        "crab"
+      ],
+      "review_words": [
+        "blue",
+        "yellow"
+      ],
+      "target_pattern": "Swim, ...!",
+      "status": "storyboard_ready"
+    },
+    {
+      "episode_id": "EP022",
+      "theme": "认识蔬菜",
+      "target_words": [
+        "carrot",
+        "tomato",
+        "corn"
+      ],
+      "review_words": [
+        "orange",
+        "red",
+        "yellow"
+      ],
+      "target_pattern": "Eat your ...!",
+      "status": "storyboard_ready"
+    },
+    {
+      "episode_id": "EP023",
+      "theme": "幼儿园文具",
+      "target_words": [
+        "bag",
+        "book",
+        "pen"
+      ],
+      "review_words": [
+        "red",
+        "blue",
+        "circle"
+      ],
+      "target_pattern": "Open the ...!",
+      "status": "storyboard_ready"
+    },
+    {
+      "episode_id": "EP024",
+      "theme": "自然公园",
+      "target_words": [
+        "tree",
+        "flower",
+        "bird"
+      ],
+      "review_words": [
+        "sun",
+        "wind"
+      ],
+      "target_pattern": "Look! A ...!",
+      "status": "storyboard_ready"
+    },
+    {
+      "episode_id": "EP025",
+      "theme": "数字启蒙 7-8-9",
+      "target_words": [
+        "seven",
+        "eight",
+        "nine"
+      ],
+      "review_words": [
+        "four",
+        "five",
+        "six"
+      ],
+      "target_pattern": "Seven, eight, nine!",
+      "status": "storyboard_ready"
+    },
+    {
+      "episode_id": "EP026",
+      "theme": "居家家具",
+      "target_words": [
+        "bed",
+        "chair",
+        "table"
+      ],
+      "review_words": [
+        "sleep",
+        "book"
+      ],
+      "target_pattern": "This is my ...!",
+      "status": "storyboard_ready"
+    },
+    {
+      "episode_id": "EP027",
+      "theme": "水果大联欢",
+      "target_words": [
+        "pear",
+        "grape",
+        "peach"
+      ],
+      "review_words": [
+        "apple",
+        "banana",
+        "milk"
+      ],
+      "target_pattern": "Mix the ...!",
+      "status": "storyboard_ready"
+    },
+    {
+      "episode_id": "EP028",
+      "theme": "音乐与乐器",
+      "target_words": [
+        "drum",
+        "bell",
+        "sing"
+      ],
+      "review_words": [
+        "dance",
+        "happy"
+      ],
+      "target_pattern": "Play the ...!",
+      "status": "storyboard_ready"
+    },
+    {
+      "episode_id": "EP029",
+      "theme": "厨房餐具",
+      "target_words": [
+        "bowl",
+        "spoon",
+        "cup"
+      ],
+      "review_words": [
+        "milk",
+        "egg",
+        "cake"
+      ],
+      "target_pattern": "Pass the ...!",
+      "status": "storyboard_ready"
+    },
+    {
+      "episode_id": "EP030",
+      "theme": "30集大收官·友谊与分享",
+      "target_words": [
+        "friend",
+        "share",
+        "love"
+      ],
+      "review_words": [
+        "happy",
+        "cake",
+        "rainbow"
+      ],
+      "target_pattern": "Let's share!",
+      "status": "storyboard_ready"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "episode_id": "EP010",
+  "title_zh": "晚安，数星星",
+  "title_en": "Good Night, Little Stars",
+  "age_group": "3-5",
+  "language_mode": "zh_guided_en_target",
+  "aspect_ratio": "16:9",
+  "target_duration_sec": 56,
+  "theme": "睡前晚安绘本",
+  "target_words": [
+    {
+      "word": "moon",
+      "phonetic": "/muːn/",
+      "zh_meaning": "月亮",
+      "syllables": "moon",
+      "prop_id": "PROP_MOON"
+    },
+    {
+      "word": "star",
+      "phonetic": "/stɑːr/",
+      "zh_meaning": "星星",
+      "syllables": "star",
+      "prop_id": "PROP_STAR"
+    },
+    {
+      "word": "sleep",
+      "phonetic": "/sliːp/",
+      "zh_meaning": "睡觉",
+      "syllables": "sleep",
+      "prop_id": "PROP_SLEEP"
+    }
+  ],
+  "review_words": [
+    "one",
+    "two",
+    "three"
+  ],
+  "target_pattern": "Good night, ...!",
+  "characters": [
+    "CHAR_BOBO",
+    "CHAR_MIMI"
+  ],
+  "stage": "rendered",
+  "gates": {
+    "text_approved": true,
+    "pilot_shots_approved": true,
+    "final_approved": false
+  }
+}

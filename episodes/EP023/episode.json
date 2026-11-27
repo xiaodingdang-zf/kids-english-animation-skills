@@ -1,0 +1,49 @@
+{
+  "episode_id": "EP023",
+  "title_zh": "波波的神奇小书包",
+  "title_en": "Bobo's Magic Schoolbag",
+  "age_group": "3-5",
+  "language_mode": "zh_guided_en_target",
+  "aspect_ratio": "16:9",
+  "target_duration_sec": 57,
+  "theme": "幼儿园文具",
+  "target_words": [
+    {
+      "word": "bag",
+      "phonetic": "/bæɡ/",
+      "zh_meaning": "书包",
+      "syllables": "bag",
+      "prop_id": "PROP_BAG"
+    },
+    {
+      "word": "book",
+      "phonetic": "/bʊk/",
+      "zh_meaning": "书",
+      "syllables": "book",
+      "prop_id": "PROP_BOOK"
+    },
+    {
+      "word": "pen",
+      "phonetic": "/pen/",
+      "zh_meaning": "笔",
+      "syllables": "pen",
+      "prop_id": "PROP_PEN"
+    }
+  ],
+  "review_words": [
+    "red",
+    "blue",
+    "circle"
+  ],
+  "target_pattern": "Open the ...!",
+  "characters": [
+    "CHAR_BOBO",
+    "CHAR_MIMI"
+  ],
+  "stage": "rendered",
+  "gates": {
+    "text_approved": true,
+    "pilot_shots_approved": true,
+    "final_approved": false
+  }
+}

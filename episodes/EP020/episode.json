@@ -1,0 +1,48 @@
+{
+  "episode_id": "EP020",
+  "title_zh": "波波的魔法生日派对",
+  "title_en": "Bobo's Magic Birthday Party",
+  "age_group": "3-5",
+  "language_mode": "zh_guided_en_target",
+  "aspect_ratio": "16:9",
+  "target_duration_sec": 58,
+  "theme": "生日派对大收官",
+  "target_words": [
+    {
+      "word": "gift",
+      "phonetic": "/ɡɪft/",
+      "zh_meaning": "礼物",
+      "syllables": "gift",
+      "prop_id": "PROP_GIFT"
+    },
+    {
+      "word": "candle",
+      "phonetic": "/ˈkæn.dəl/",
+      "zh_meaning": "蜡烛",
+      "syllables": "can-dle",
+      "prop_id": "PROP_CANDLE"
+    },
+    {
+      "word": "wish",
+      "phonetic": "/wɪʃ/",
+      "zh_meaning": "许愿",
+      "syllables": "wish",
+      "prop_id": "PROP_WISH"
+    }
+  ],
+  "review_words": [
+    "cake",
+    "happy"
+  ],
+  "target_pattern": "Happy birthday!",
+  "characters": [
+    "CHAR_BOBO",
+    "CHAR_MIMI"
+  ],
+  "stage": "rendered",
+  "gates": {
+    "text_approved": true,
+    "pilot_shots_approved": true,
+    "final_approved": false
+  }
+}

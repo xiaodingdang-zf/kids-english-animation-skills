@@ -1,0 +1,47 @@
+{
+  "episode_id": "EP003",
+  "title_zh": "会变魔术的彩虹气球",
+  "title_en": "Magic Rainbow Balloons",
+  "age_group": "3-5",
+  "language_mode": "zh_guided_en_target",
+  "aspect_ratio": "16:9",
+  "target_duration_sec": 56,
+  "theme": "彩虹颜色",
+  "target_words": [
+    {
+      "word": "red",
+      "phonetic": "/red/",
+      "zh_meaning": "红色",
+      "syllables": "red",
+      "prop_id": "PROP_BALLOON_RED"
+    },
+    {
+      "word": "blue",
+      "phonetic": "/bluː/",
+      "zh_meaning": "蓝色",
+      "syllables": "blue",
+      "prop_id": "PROP_BALLOON_BLUE"
+    },
+    {
+      "word": "yellow",
+      "phonetic": "/ˈjel.əʊ/",
+      "zh_meaning": "黄色",
+      "syllables": "yel-low",
+      "prop_id": "PROP_BALLOON_YELLOW"
+    }
+  ],
+  "review_words": [
+    "elephant"
+  ],
+  "target_pattern": "It is ...!",
+  "characters": [
+    "CHAR_BOBO",
+    "CHAR_MIMI"
+  ],
+  "stage": "rendered",
+  "gates": {
+    "text_approved": true,
+    "pilot_shots_approved": true,
+    "final_approved": false
+  }
+}

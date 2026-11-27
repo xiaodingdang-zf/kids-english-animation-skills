@@ -1,0 +1,48 @@
+{
+  "episode_id": "EP024",
+  "title_zh": "唱歌的小鸟和大树",
+  "title_en": "Singing Bird and Big Tree",
+  "age_group": "3-5",
+  "language_mode": "zh_guided_en_target",
+  "aspect_ratio": "16:9",
+  "target_duration_sec": 57,
+  "theme": "自然公园",
+  "target_words": [
+    {
+      "word": "tree",
+      "phonetic": "/triː/",
+      "zh_meaning": "大树",
+      "syllables": "tree",
+      "prop_id": "PROP_TREE"
+    },
+    {
+      "word": "flower",
+      "phonetic": "/ˈflaʊ.ər/",
+      "zh_meaning": "花朵",
+      "syllables": "flow-er",
+      "prop_id": "PROP_FLOWER"
+    },
+    {
+      "word": "bird",
+      "phonetic": "/bɜːd/",
+      "zh_meaning": "小鸟",
+      "syllables": "bird",
+      "prop_id": "PROP_BIRD"
+    }
+  ],
+  "review_words": [
+    "sun",
+    "wind"
+  ],
+  "target_pattern": "Look! A ...!",
+  "characters": [
+    "CHAR_BOBO",
+    "CHAR_MIMI"
+  ],
+  "stage": "rendered",
+  "gates": {
+    "text_approved": true,
+    "pilot_shots_approved": true,
+    "final_approved": false
+  }
+}

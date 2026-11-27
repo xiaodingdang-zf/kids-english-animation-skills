@@ -1,0 +1,49 @@
+{
+  "episode_id": "EP025",
+  "title_zh": "数字小火车 7-8-9",
+  "title_en": "Choo-Choo Number Train 7-8-9",
+  "age_group": "3-5",
+  "language_mode": "zh_guided_en_target",
+  "aspect_ratio": "16:9",
+  "target_duration_sec": 56,
+  "theme": "数字启蒙 7-8-9",
+  "target_words": [
+    {
+      "word": "seven",
+      "phonetic": "/ˈsev.ən/",
+      "zh_meaning": "七",
+      "syllables": "sev-en",
+      "prop_id": "PROP_NUM_SEVEN"
+    },
+    {
+      "word": "eight",
+      "phonetic": "/eɪt/",
+      "zh_meaning": "八",
+      "syllables": "eight",
+      "prop_id": "PROP_NUM_EIGHT"
+    },
+    {
+      "word": "nine",
+      "phonetic": "/naɪn/",
+      "zh_meaning": "九",
+      "syllables": "nine",
+      "prop_id": "PROP_NUM_NINE"
+    }
+  ],
+  "review_words": [
+    "four",
+    "five",
+    "six"
+  ],
+  "target_pattern": "Seven, eight, nine!",
+  "characters": [
+    "CHAR_BOBO",
+    "CHAR_MIMI"
+  ],
+  "stage": "rendered",
+  "gates": {
+    "text_approved": true,
+    "pilot_shots_approved": true,
+    "final_approved": false
+  }
+}
